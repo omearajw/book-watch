@@ -6,7 +6,7 @@
         "ebay": "ok",
         "abebooks": "ok",
         "wob": "ok",
-        "amazon": "ok"
+        "amazon": "blocked"
       },
       "listings": [
         {
@@ -226,7 +226,7 @@
           "price": 1.72,
           "total": 14.05,
           "postage": "£12.33 postage",
-          "condition": "Very Good · seller 99.7% (15324)",
+          "condition": "Very Good · seller 99.7% (15325)",
           "url": "https://www.ebay.co.uk/itm/307266902039",
           "image": "https://i.ebayimg.com/images/g/bKcAAeSwy6ZrCf82/s-l225.jpg",
           "strength": "other",
@@ -310,7 +310,7 @@
           "price": 8.36,
           "total": 16.45,
           "postage": "£8.09 postage",
-          "condition": "Good · seller 99.8% (20527)",
+          "condition": "Good · seller 99.8% (20528)",
           "url": "https://www.ebay.co.uk/itm/366457913116",
           "image": "https://i.ebayimg.com/images/g/SDwAAeSwBPVrCwwq/s-l225.jpg",
           "strength": "other",
@@ -331,7 +331,7 @@
           "price": 8.54,
           "total": 16.64,
           "postage": "£8.10 postage",
-          "condition": "Very Good · seller 99.9% (7219)",
+          "condition": "Very Good · seller 99.9% (7221)",
           "url": "https://www.ebay.co.uk/itm/168339726592",
           "image": null,
           "strength": "other",
@@ -436,7 +436,7 @@
           "price": 7.63,
           "total": 21.02,
           "postage": "£13.39 postage",
-          "condition": "Good · seller 99.0% (20924)",
+          "condition": "Good · seller 99.0% (20925)",
           "url": "https://www.ebay.co.uk/itm/168820115079",
           "image": "https://i.ebayimg.com/images/g/tC8AAeSwihBqvoRK/s-l225.jpg",
           "strength": "other",
@@ -730,7 +730,7 @@
           "price": 28.89,
           "total": 39.53,
           "postage": "£10.64 postage",
-          "condition": "Very Good · seller 98.9% (1481749)",
+          "condition": "Very Good · seller 98.9% (1481773)",
           "url": "https://www.ebay.co.uk/itm/388539974988",
           "image": "https://i.ebayimg.com/images/g/yWUAAeSwWfppOUVA/s-l225.jpg",
           "strength": "other",
