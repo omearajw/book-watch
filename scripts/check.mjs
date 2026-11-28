@@ -13,6 +13,7 @@ const DRY = process.argv.includes('--dry-run');
 const DETAIL_LIMIT = 15;
 const FORGET_AFTER_DAYS = 60;
 const SUMMARISE_OVER = 3;
+const AUCTION_ALERT_HOURS = 24;
 
 const today = new Date().toISOString().slice(0, 10);
 const readJson = async (path, fallback) => { try { return JSON.parse(await readFile(path, 'utf8')); } catch { return fallback; } };
@@ -85,7 +86,7 @@ for (const watch of watches) {
   for (const key of watch.sites ?? Object.keys(sites)) {
     if (!sites[key]) continue;
     try {
-      const { status, listings } = await sites[key].search(watch.query);
+      const { status, listings } = await sites[key].search(watch.query, watch);
       siteStatus[key] = status === 200 ? 'ok' : 'blocked';
       for (const l of listings) if (!found.has(l.id)) found.set(l.id, { ...l, source: key });
     } catch (e) {
@@ -119,6 +120,9 @@ for (const watch of watches) {
     }
   }
 
+  // Item pages are read for description words and photos; a watch with neither (the GPU
+  // watches) would only spend the shared per-run budget.
+  const wantsDetails = Boolean(watch.photos?.length || watch.strong?.length || watch.possible?.length);
   const relevant = [];
   for (const listing of found.values()) {
     const seen = (state.seen[listing.id] ??= { firstSeen: today });
@@ -127,7 +131,7 @@ for (const watch of watches) {
 
     let cls = classify(listing, watch);
     // Details saved before photos were collected count as missing, so they're read again once.
-    if (cls.relevant && cls.underPrice && !seen.details?.photos && await readDetails(listing, seen)) cls = classify(listing, watch);
+    if (wantsDetails && cls.relevant && cls.underPrice && !seen.details?.photos && await readDetails(listing, seen)) cls = classify(listing, watch);
 
     const cached = seen.photo?.[watch.id];
     let photo = photoKey && cached?.refs === photoKey ? cached : null;
@@ -149,7 +153,9 @@ for (const watch of watches) {
     const looksLike = Boolean(photo?.looksLike) && !notThis.has(listing.id);
 
     const cheaperThanLastAlert = seen.alertedPrice == null || listing.total < seen.alertedPrice - 0.005;
-    if (cls.alertable && !listing.reserved && cheaperThanLastAlert) alerts.push({ watch, listing, cls, seen });
+    // An auction's early bid isn't its price, so it only alerts in its last day.
+    const auctionTooEarly = listing.auction && (!listing.endsAt || new Date(listing.endsAt) - Date.now() > AUCTION_ALERT_HOURS * 3600000);
+    if (cls.alertable && !listing.reserved && !auctionTooEarly && cheaperThanLastAlert) alerts.push({ watch, listing, cls, seen });
     if (cls.relevant) {
       relevant.push({
         site: listing.site,
@@ -168,6 +174,9 @@ for (const watch of watches) {
         sellerStars: listing.sellerStars ?? null,
         sellerReviews: listing.sellerReviews ?? null,
         reserved: listing.reserved ?? false,
+        auction: listing.auction ?? false,
+        bids: listing.bids ?? null,
+        endsAt: listing.endsAt ?? null,
         photoScore: photo?.score ?? null,
         looksLike,
         firstSeen: seen.firstSeen,
@@ -181,8 +190,15 @@ for (const watch of watches) {
   console.log(`${watch.id}: ${found.size} found, ${relevant.length} relevant, ${relevant.filter(r => r.alertable).length} under price, ${relevant.filter(r => r.photoScore != null).length} photo-scored (${relevant.filter(r => r.looksLike).length} look like), ${Object.entries(siteStatus).map(([k, v]) => `${k}=${v}`).join(' ')}`);
 }
 
-function describe({ listing, cls }) {
-  const why = cls.strength === 'strong' ? `mentions "${cls.matchedTerm}"` : `might be: "${cls.matchedTerm}"`;
+function describe({ watch, listing, cls }) {
+  const reasons = [
+    watch.typicalPrice ? `${gbp(watch.typicalPrice - listing.total)} under usual`
+      : cls.strength === 'strong' ? `mentions "${cls.matchedTerm}"`
+      : cls.strength === 'possible' ? `might be: "${cls.matchedTerm}"`
+      : `under ${gbp(watch.maxPrice)}`,
+  ];
+  if (listing.auction) reasons.push(`auction, ends in ${Math.max(1, Math.round((new Date(listing.endsAt) - Date.now()) / 3600000))}h`);
+  const why = reasons.join(', ');
   const postage = listing.postage === 'not included' ? ' + postage' : '';
   const seller = listing.sellerStars != null ? `, seller ${listing.sellerStars}★ (${listing.sellerReviews})` : '';
   return { why, postage, seller };
@@ -202,6 +218,10 @@ if (!DRY && alerts.length) {
   if (canPush && liveSubs.length) {
     const byWatch = Map.groupBy(alerts, a => a.watch.id);
     for (const group of byWatch.values()) {
+      // A phone that has picked its watches only hears about those; one that hasn't hears about all.
+      const watchId = group[0].watch.id;
+      const subs = liveSubs.filter(s => !s.watches || s.watches.includes(watchId));
+      if (!subs.length) continue;
       const payloads = group.length > SUMMARISE_OVER
         ? [{
             title: `${group.length} new listings: ${group[0].watch.name}`,
@@ -211,13 +231,13 @@ if (!DRY && alerts.length) {
         : group.map(a => {
             const { why, postage } = describe(a);
             return {
-              title: `${a.cls.strength === 'strong' ? 'Match' : 'Possible match'}: ${gbp(a.listing.total)}${postage} on ${a.listing.site}`,
+              title: `${a.watch.typicalPrice ? 'Great deal' : a.cls.strength === 'strong' ? 'Match' : a.cls.strength === 'possible' ? 'Possible match' : 'Under your price'}: ${gbp(a.listing.total)}${postage} on ${a.listing.site}`,
               body: `${a.listing.title} (${why})`,
               url: a.listing.url,
             };
           });
       for (const p of payloads) {
-        const { sent, dead } = await sendPush(liveSubs.filter(s => !deadNow.has(s.endpoint)), p);
+        const { sent, dead } = await sendPush(subs.filter(s => !deadNow.has(s.endpoint)), p);
         if (sent) delivered = true;
         dead.forEach(e => deadNow.add(e));
       }

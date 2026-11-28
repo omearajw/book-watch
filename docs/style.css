@@ -16,6 +16,8 @@
   --warn-bg: #fbe9e3;
   --photo: #1f5f7a;
   --photo-bg: #e2f0f6;
+  --deal: #23703f;
+  --deal-bg: #e1f2e6;
   --shadow: 0 1px 2px rgb(42 34 48 / 6%), 0 4px 16px rgb(42 34 48 / 6%);
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
@@ -41,6 +43,8 @@
     --warn-bg: #3d2520;
     --photo: #8fcbe3;
     --photo-bg: #1f3540;
+    --deal: #86d4a0;
+    --deal-bg: #1d3826;
     --shadow: none;
     color-scheme: dark;
   }
@@ -157,6 +161,29 @@ h2.section-title { font: 600 15px/1.3 var(--sans); margin: 0 0 6px; }
 .badge.possible { color: var(--maybe); background: var(--maybe-bg); }
 .badge.reserved { color: var(--muted); background: var(--surface-2); }
 .badge.photo { color: var(--photo); background: var(--photo-bg); }
+.badge.great { color: var(--deal); background: var(--deal-bg); }
+.badge.good { color: var(--maybe); background: var(--maybe-bg); }
+.badge.auction { color: var(--muted); background: var(--surface-2); }
+.usual { margin: 10px 0 0; font-size: 14px; color: var(--muted); }
+
+/* The best deal has to read at a glance: its own bordered panel above the list, larger photo
+   and price, and the saving in the deal colour. */
+.best {
+  display: flex; gap: 14px; margin: 0 16px 16px; padding: 12px; border-radius: 14px;
+  border: 2px solid var(--deal); background: var(--deal-bg); color: inherit; text-decoration: none;
+}
+.best.good { border-color: var(--maybe); background: var(--maybe-bg); }
+.best:active { opacity: 0.85; }
+.best .thumb { flex: none; width: 92px; height: 122px; border-radius: 10px; overflow: hidden; background: var(--surface); }
+.best .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.best .body { min-width: 0; flex: 1; }
+.best-label { margin: 0; font: 700 12px var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--deal); }
+.best.good .best-label, .best.good .best-saving { color: var(--maybe); }
+.best-price { margin: 2px 0 0; font: 600 26px/1.15 var(--serif); font-variant-numeric: tabular-nums; }
+.best-price small { font: 12px var(--sans); color: var(--muted); margin-left: 6px; }
+.best-saving { margin: 2px 0 6px; font: 600 14px var(--sans); color: var(--deal); }
+.best .name { margin: 0; font-size: 15px; overflow-wrap: anywhere; }
+.best .meta { margin: 3px 0 0; font-size: 13px; color: var(--muted); }
 .empty { padding: 18px 16px 20px; color: var(--muted); font-size: 15px; margin: 0; }
 .more { display: block; width: 100%; border: 0; border-top: 1px solid var(--line); background: none; padding: 12px; color: var(--accent); font: 500 14px var(--sans); cursor: pointer; }
 
@@ -182,6 +209,9 @@ h2.section-title { font: 600 15px/1.3 var(--sans); margin: 0 0 6px; }
 .key-row input { flex: 1; min-width: 0; }
 .steps { padding-left: 20px; margin: 8px 0 0; font-size: 15px; }
 .steps li + li { margin-top: 4px; }
+.notify-watches { border: 0; padding: 0; margin: 12px 0 0; }
+.notify-watches legend { font-weight: 600; font-size: 14px; padding: 0; }
+.notify-watches .checks { flex-direction: column; gap: 10px; }
 .row-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
 
 input, select, textarea {

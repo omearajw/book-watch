@@ -2,7 +2,7 @@ import { config } from './config.js';
 
 const { owner, repo, branch } = config;
 const API = `https://api.github.com/repos/${owner}/${repo}`;
-const SITE_NAMES = { vinted: 'Vinted', ebay: 'eBay', abebooks: 'AbeBooks', wob: 'World of Books', amazon: 'Amazon' };
+const SITE_NAMES = { vinted: 'Vinted', ebay: 'eBay', abebooks: 'AbeBooks', wob: 'World of Books', amazon: 'Amazon', overclockers: 'Overclockers', ebuyer: 'Ebuyer' };
 const TOKEN_KEY = 'bookwatch.token';
 const SHOWN = 15;
 
@@ -155,15 +155,58 @@ async function loadStatus() {
 const wrongCoverPath = (watchId, listingId) => `data/photos/not/${watchId}-${listingId.replace(/[^a-z0-9]+/gi, '-')}.jpg`;
 const looksLike = (l, w) => l.looksLike && !(w.notThis ?? []).includes(l.id);
 
+const AUCTION_FINAL_HOURS = 24;
+const hoursLeft = l => (l.endsAt ? (new Date(l.endsAt) - Date.now()) / 3600000 : Infinity);
+
+// A watch with a usual price rates each listing against it: at or under the watch's price is a
+// great deal (and alerts), under the "show up to" price is a good one. An auction is only rated
+// in its last day: before that its bid isn't a price anyone will pay, so a rating would mislead.
+const dealCeiling = w => w.showUpTo || w.typicalPrice;
+const underCeiling = (l, w) => w.typicalPrice && l.total != null && l.total <= dealCeiling(w);
+function deal(l, w) {
+  if (!underCeiling(l, w) || (l.auction && hoursLeft(l) > AUCTION_FINAL_HOURS)) return null;
+  const saving = w.typicalPrice - l.total;
+  return { tier: l.total <= w.maxPrice ? 'great' : 'good', saving, percent: Math.round((saving / w.typicalPrice) * 100) };
+}
+const savingText = d => (d.saving < 0.5 ? 'about the usual price' : `${gbp(Math.round(d.saving))} under usual${d.percent >= 1 ? ` (${d.percent}%)` : ''}`);
+function endsIn(l) {
+  const h = hoursLeft(l);
+  if (!Number.isFinite(h)) return 'auction';
+  if (h <= 0) return 'ended';
+  if (h < 1) return `ends in ${Math.max(1, Math.round(h * 60))} min`;
+  if (h < 48) return `ends in ${Math.round(h)}h`;
+  return `ends in ${Math.round(h / 24)} days`;
+}
+
+function bestDeal(l, w, d) {
+  const postage = postageText(l);
+  const meta = [l.site, l.auction ? `Auction · current bid · ${endsIn(l)}` : null, l.condition].filter(Boolean).map(esc).join(' · ');
+  return `<a class="best ${d.tier}" href="${esc(l.url)}" target="_blank" rel="noopener">
+    <div class="thumb">${l.image ? `<img src="${esc(l.image)}" alt="" referrerpolicy="no-referrer">` : ''}</div>
+    <div class="body">
+      <p class="best-label">Best deal${d.tier === 'great' ? ' · under your price' : ''}</p>
+      <p class="best-price">${esc(gbp(l.total))}${postage ? `<small>${esc(postage)}</small>` : ''}</p>
+      <p class="best-saving">${esc(savingText(d))}</p>
+      <p class="name">${esc(l.title)}</p>
+      <p class="meta">${meta}</p>
+    </div>
+  </a>`;
+}
+
+const postageText = l => (l.postage === 'not included' ? '+ postage' : l.postage === 'free UK delivery' || /free/i.test(l.postage ?? '') ? 'free postage' : l.total !== l.price ? 'incl. postage' : '');
+
 function listingRow(l, w) {
   const badges = [];
   const flagged = looksLike(l, w);
+  const d = deal(l, w);
+  if (d) badges.push(`<span class="badge ${d.tier}">${d.tier === 'great' ? 'Great deal' : 'Good deal'} · ${esc(savingText(d))}</span>`);
+  if (l.auction) badges.push(`<span class="badge auction">Auction · current bid · ${esc(endsIn(l))}</span>`);
   if (flagged) badges.push('<span class="badge photo">Looks like your photo</span>');
   if (l.strength === 'strong') badges.push(`<span class="badge strong">Mentions “${esc(l.matchedTerm)}”</span>`);
   if (l.strength === 'possible') badges.push(`<span class="badge possible">Maybe: “${esc(l.matchedTerm)}”</span>`);
   if (l.reserved) badges.push('<span class="badge reserved">Reserved</span>');
   const meta = [l.site, l.condition, l.sellerStars != null ? `seller ${l.sellerStars}★ (${l.sellerReviews})` : null].filter(Boolean).map(esc).join(' · ');
-  const postage = l.postage === 'not included' ? '+ postage' : l.postage === 'free UK delivery' || /free/i.test(l.postage ?? '') ? 'free postage' : l.total !== l.price ? 'incl. postage' : '';
+  const postage = postageText(l);
   return `<li class="listing"><a href="${esc(l.url)}" target="_blank" rel="noopener">
     <div class="thumb">${l.image ? `<img src="${esc(l.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}</div>
     <div class="body"><p class="price">${esc(gbp(l.total))}${postage ? `<small>${esc(postage)}</small>` : ''}</p>${badges.join('')}<p class="name">${esc(l.title)}</p><p class="meta">${meta}</p></div>
@@ -173,7 +216,13 @@ function listingRow(l, w) {
 function watchCard(w) {
   const m = matches.watches[w.id] ?? { sites: {}, listings: [] };
   const all = m.listings ?? [];
-  const alerts = all.filter(l => l.alertable || (looksLike(l, w) && l.underPrice));
+  // Rated deals first, cheapest first; auctions not yet in their last day follow, soonest-ending first.
+  const deals = w.typicalPrice ? [
+    ...all.filter(l => deal(l, w)).sort((a, b) => a.total - b.total),
+    ...all.filter(l => underCeiling(l, w) && !deal(l, w)).sort((a, b) => hoursLeft(a) - hoursLeft(b)),
+  ] : null;
+  const best = deals?.find(l => deal(l, w) && !l.reserved) ?? null;
+  const alerts = deals ? deals.filter(l => l !== best) : all.filter(l => l.alertable || (looksLike(l, w) && l.underPrice));
   const tab = ui.tab[w.id] ?? 'alerts';
   const shown = tab === 'alerts' ? alerts : all;
   const limit = ui.expanded[w.id] ? shown.length : SHOWN;
@@ -186,9 +235,14 @@ function watchCard(w) {
     return `<span class="site ${esc(s ?? '')}">${esc(label)}</span>`;
   }).join('');
 
-  const emptyText = tab === 'alerts'
-    ? (all.length ? `Nothing matching under ${gbp(w.maxPrice)} right now. You'll get a notification when something appears.` : 'No results yet. The first check runs within 15 minutes of adding a watch.')
-    : 'No listings found yet.';
+  const emptyText = tab !== 'alerts' ? 'No listings found yet.'
+    : !all.length ? 'No results yet. The first check runs within 15 minutes of adding a watch.'
+    : deals ? (best ? `No other deals under ${gbp(dealCeiling(w))} right now.` : `No deals under ${gbp(dealCeiling(w))} right now. You'll get a notification when one comes in under ${gbp(w.maxPrice)}.`)
+    : `Nothing matching under ${gbp(w.maxPrice)} right now. You'll get a notification when something appears.`;
+  const alertsTab = deals ? `${best ? 'More deals' : 'Deals'} (${alerts.length})` : `Under ${gbp(w.maxPrice)} (${alerts.length})`;
+  const usual = w.typicalPrice
+    ? `<p class="usual">Usually sells for ${esc(gbp(w.typicalPrice))} used${w.typicalSetOn ? ` · set ${esc(new Date(w.typicalSetOn).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }))}` : ''}</p>`
+    : '';
 
   return `<article class="watch" data-id="${esc(w.id)}">
     <div class="watch-head">
@@ -205,10 +259,12 @@ function watchCard(w) {
         </span>
         ${dirty ? '<button class="btn primary" data-save-price>Save</button>' : ''}
       </div>
+      ${usual}
       <div class="sites">${siteChips}</div>
     </div>
+    ${best ? bestDeal(best, w, deal(best, w)) : ''}
     <div class="tabs" role="tablist">
-      <button role="tab" data-tab="alerts" aria-selected="${tab === 'alerts'}">Under ${esc(gbp(w.maxPrice))} (${alerts.length})</button>
+      <button role="tab" data-tab="alerts" aria-selected="${tab === 'alerts'}">${esc(alertsTab)}</button>
       <button role="tab" data-tab="all" aria-selected="${tab === 'all'}">All listings (${all.length})</button>
     </div>
     ${shown.length ? `<ul class="listings">${shown.slice(0, limit).map(l => listingRow(l, w)).join('')}</ul>` : `<p class="empty">${esc(emptyText)}</p>`}
@@ -260,11 +316,43 @@ async function renderNotifyPanel() {
   const reg = await navigator.serviceWorker.ready;
   const sub = await reg.pushManager.getSubscription();
   if (Notification.permission === 'granted' && sub) {
-    el.innerHTML = `<p>On for this phone.</p><div class="row-actions"><button class="btn" id="test-push">Send a test</button></div>`;
+    const chosen = await phoneWatches(sub);
+    el.innerHTML = `<p>On for this phone.</p>
+      <fieldset class="notify-watches"><legend>Notify this phone about</legend>
+        <div class="checks">${watches.map(w => `<label><input type="checkbox" name="notify-watch" value="${esc(w.id)}" ${!chosen || chosen.includes(w.id) ? 'checked' : ''} ${token ? '' : 'disabled'}> ${esc(w.name)}</label>`).join('')}</div>
+        <p class="hint">${token ? 'Each phone picks its own. Watches added later stay off here until you tick them.' : 'Add the editing key below to change these.'}</p>
+      </fieldset>
+      <div class="row-actions"><button class="btn" id="test-push">Send a test</button></div>`;
     $('#test-push').onclick = () => saveSubscription(sub, 'Test requested. It should arrive within a couple of minutes.');
+    el.querySelector('.notify-watches').onchange = () => saveNotifyWatches(sub);
   } else {
     el.innerHTML = `<p class="hint">Get a notification on this phone when a listing matches.</p><div class="row-actions"><button class="btn primary" id="enable-push">Turn on notifications</button></div>`;
     $('#enable-push').onclick = enablePush;
+  }
+}
+
+// null means the phone hasn't picked yet, which the checker treats as every watch.
+async function phoneWatches(sub) {
+  try {
+    const { data } = await readJson('data/push-subscriptions.json');
+    return (data.subscriptions ?? []).find(s => s.endpoint === sub.endpoint)?.watches ?? null;
+  } catch {
+    return null;
+  }
+}
+
+async function saveNotifyWatches(sub) {
+  const boxes = [...document.querySelectorAll('input[name=notify-watch]')];
+  const ids = boxes.filter(b => b.checked).map(b => b.value);
+  const endpoint = sub.endpoint;
+  try {
+    await updateJson('data/push-subscriptions.json', d => ({
+      subscriptions: (d.subscriptions ?? []).map(s => (s.endpoint === endpoint ? { ...s, watches: ids } : s)),
+    }), 'Notifications: choose watches');
+    toast(ids.length ? `Saved. This phone hears about ${ids.length === 1 ? watches.find(w => w.id === ids[0])?.name : `${ids.length} watches`}.` : "Saved. This phone won't get listing notifications.");
+  } catch (e) {
+    toast(e.message, 6000);
+    renderNotifyPanel();
   }
 }
 
@@ -295,7 +383,7 @@ async function saveSubscription(sub, doneMessage) {
     await updateJson('data/push-subscriptions.json', d => {
       const existing = (d.subscriptions ?? []).find(s => s.endpoint === json.endpoint);
       const others = (d.subscriptions ?? []).filter(s => s.endpoint !== json.endpoint);
-      return { subscriptions: [...others, { endpoint: json.endpoint, keys: json.keys, label, addedAt: existing?.addedAt ?? new Date().toISOString(), testAt: new Date().toISOString() }] };
+      return { subscriptions: [...others, { endpoint: json.endpoint, keys: json.keys, label, addedAt: existing?.addedAt ?? new Date().toISOString(), testAt: new Date().toISOString(), ...(existing?.watches ? { watches: existing.watches } : {}) }] };
     }, `Notifications: ${label}`);
     toast(doneMessage, 6000);
   } catch (e) {
@@ -326,6 +414,9 @@ function openEditor(watch) {
   form.watchName.value = w.name;
   form.query.value = w.query;
   form.maxPrice.value = w.maxPrice;
+  form.typicalPrice.value = w.typicalPrice ?? '';
+  form.showUpTo.value = w.showUpTo ?? '';
+  form.wholeWords.checked = Boolean(w.wholeWords);
   form.alertOn.value = w.alertOn ?? 'possible';
   form.mustInclude.value = (w.mustInclude ?? []).join(', ');
   form.strong.value = (w.strong ?? []).join(', ');
@@ -376,6 +467,9 @@ function readEditor() {
     name: f.watchName.value.trim(),
     query,
     maxPrice: Number(f.maxPrice.value),
+    typicalPrice: Number(f.typicalPrice.value) || null,
+    showUpTo: Number(f.showUpTo.value) || null,
+    wholeWords: f.wholeWords.checked,
     alertOn: f.alertOn.value,
     mustInclude: list(f.mustInclude.value).length ? list(f.mustInclude.value) : [query],
     strong: list(f.strong.value),
@@ -463,6 +557,10 @@ function wireEvents() {
     }
     fields.photos = editorPhotos.map(p => p.path);
     fields.notThis = editorNot;
+    const old = watches.find(x => x.id === id);
+    fields.typicalSetOn = !fields.typicalPrice ? null
+      : fields.typicalPrice === old?.typicalPrice ? old.typicalSetOn ?? null
+      : new Date().toISOString().slice(0, 10);
     const ok = id
       ? await saveWatches(ws => ws.map(x => (x.id === id ? { ...x, ...fields } : x)), `Edit watch: ${fields.name}`, 'Saved. Checking again now; new results in a couple of minutes.')
       : await saveWatches(ws => [...ws, { id: watchId, ...fields }], `Add watch: ${fields.name}`, 'Added. The first results arrive in a couple of minutes.');
@@ -543,6 +641,7 @@ async function load(manual = false) {
     watches = w.data.watches ?? [];
     matches = m.data ?? { watches: {} };
     render();
+    renderNotifyPanel();
     loadStatus();
     if (manual) toast('Up to date.');
   } catch (e) {

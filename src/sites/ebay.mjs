@@ -35,20 +35,26 @@ async function api(path) {
   });
 }
 
+const PARTS_ONLY = '7000';
 const gbp = amount => (amount?.currency === 'GBP' && amount.value != null ? Number(amount.value) : null);
 
-export async function search(query) {
-  const res = await api(`/buy/browse/v1/item_summary/search?q=${encodeURIComponent(query)}&limit=100&filter=${encodeURIComponent('deliveryCountry:GB')}`);
+export async function search(query, watch = {}) {
+  // Without buyingOptions eBay returns fixed-price listings only and silently drops auctions.
+  const filter = encodeURIComponent('deliveryCountry:GB,buyingOptions:{FIXED_PRICE|AUCTION}');
+  const category = watch.ebayCategory ? `&category_ids=${encodeURIComponent(watch.ebayCategory)}` : '';
+  const res = await api(`/buy/browse/v1/item_summary/search?q=${encodeURIComponent(query)}&limit=200&filter=${filter}${category}`);
   const body = await res.json().catch(() => ({}));
   const listings = [];
   for (const item of body.itemSummaries ?? []) {
+    // "For parts or not working" is often only in the condition, not the title.
+    if (item.conditionId === PARTS_ONLY) continue;
     const auction = !item.buyingOptions?.includes('FIXED_PRICE');
     const price = auction ? gbp(item.currentBidPrice) ?? gbp(item.price) : gbp(item.price);
     if (price == null) continue;
     const shipping = gbp(item.shippingOptions?.[0]?.shippingCost);
     const id = item.legacyItemId ?? item.itemId;
-    const seller = item.seller?.feedbackScore > 0 ? `seller ${item.seller.feedbackPercentage}% (${item.seller.feedbackScore})` : null;
-    const ends = item.itemEndDate ? new Date(item.itemEndDate).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'Europe/London' }) : null;
+    // A seller who hides their feedback shows as 0.0%, which reads as a terrible rating.
+    const seller = item.seller?.feedbackScore > 0 && Number(item.seller.feedbackPercentage) > 0 ? `seller ${item.seller.feedbackPercentage}% (${item.seller.feedbackScore})` : null;
     listings.push({
       site: 'eBay',
       id: `ebay:${id}`,
@@ -57,8 +63,10 @@ export async function search(query) {
       price,
       total: shipping == null ? price : Math.round((price + shipping) * 100) / 100,
       postage: shipping == null ? 'not included' : shipping === 0 ? 'free UK delivery' : `£${shipping.toFixed(2)} postage`,
-      // An auction's price is only the current bid, so it says so where the condition is shown.
-      condition: [item.condition, auction ? `auction, ${item.bidCount ?? 0} bids${ends ? `, ends ${ends}` : ''}` : null, seller].filter(Boolean).join(' · ') || null,
+      condition: [item.condition, seller].filter(Boolean).join(' · ') || null,
+      auction,
+      bids: auction ? item.bidCount ?? 0 : null,
+      endsAt: auction ? item.itemEndDate ?? null : null,
       url: item.legacyItemId ? `https://www.ebay.co.uk/itm/${item.legacyItemId}` : item.itemWebUrl,
       image: item.image?.imageUrl ?? item.thumbnailImages?.[0]?.imageUrl ?? null,
     });
