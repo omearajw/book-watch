@@ -1,19 +1,24 @@
 import { get, decode, money } from '../http.mjs';
 
-// Vinted's JSON API moved and now 404s; the server-rendered catalog page carries every
-// listing in its overlay link title: "<title>, Condition: <c>, <price> £, <price incl. buyer protection> £".
+// Vinted's JSON API moved and now 404s; the server-rendered catalog page describes every
+// listing in a title attribute: "<title>, Condition: <c>, <price> £, <price incl. buyer protection> £".
+// The title moved off the overlay link in Nov 2026, so each grid item is read as a whole.
 export async function search(query) {
   const url = `https://www.vinted.co.uk/catalog?search_text=${encodeURIComponent(query)}&order=newest_first`;
   const { status, body } = await get(url);
   const images = new Map([...body.matchAll(/<img src="([^"]+)"[^>]*data-testid="product-item-id-(\d+)--image--img"/g)].map(m => [m[2], decode(m[1])]));
   const listings = [];
-  for (const m of body.matchAll(/<a href="\/items\/(\d+)([^"?]*)[^"]*"[^>]*overlay-link"[^>]*title="([^"]+)"/g)) {
-    const raw = decode(m[3]);
+  for (const item of body.split('data-testid="grid-item"').slice(1)) {
+    const link = item.match(/<a href="\/items\/(\d+)([^"?]*)/);
+    const title = item.match(/title="([^"]+ £[^"]*)"/)?.[1];
+    if (!link || !title) continue;
+    const m = [null, link[1], link[2]];
+    const raw = decode(title);
     const p = raw.match(/^(.*?), (?:Condition: ([^,]+), )?([\d.,]+) £(?:, ([\d.,]+) £)?/);
     listings.push({
       site: 'Vinted',
       id: `vinted:${m[1]}`,
-      title: p?.[1] ?? raw,
+      title: (p?.[1] ?? raw).replace(/, Brand: [^,]+$/, ''),
       condition: p?.[2] ?? null,
       price: money(p?.[3]),
       total: money(p?.[4]) ?? money(p?.[3]),
