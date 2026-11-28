@@ -2,7 +2,7 @@ import { config } from './config.js';
 
 const { owner, repo, branch } = config;
 const API = `https://api.github.com/repos/${owner}/${repo}`;
-const SITE_NAMES = { vinted: 'Vinted', ebay: 'eBay', abebooks: 'AbeBooks', wob: 'World of Books', amazon: 'Amazon', overclockers: 'Overclockers', ebuyer: 'Ebuyer' };
+const SITE_NAMES = { vinted: 'Vinted', ebay: 'eBay', abebooks: 'AbeBooks', wob: 'World of Books', amazon: 'Amazon', overclockers: 'Overclockers' };
 const TOKEN_KEY = 'bookwatch.token';
 const SHOWN = 15;
 
@@ -193,6 +193,19 @@ function bestDeal(l, w, d) {
   </a>`;
 }
 
+// eBay offers are on the item price, so postage comes off. Aim for the watch's great-deal price,
+// but no lower than 80% of the asking price: sellers mostly decline lower offers, and many set an
+// automatic decline below about that. No suggestion when even that wouldn't be a deal.
+const OFFER_FLOOR = 0.8;
+function suggestedOffer(l, w) {
+  if (!l.acceptsOffers || !w.typicalPrice || l.price == null || l.total <= w.maxPrice) return null;
+  const postage = l.total - l.price;
+  const target = Math.max(w.maxPrice, l.total * OFFER_FLOOR);
+  if (target > w.typicalPrice) return null;
+  const offer = Math.floor((target - postage) / 5) * 5;
+  return offer > 0 && offer < l.price ? { offer, total: offer + postage } : null;
+}
+
 const postageText = l => (l.postage === 'not included' ? '+ postage' : l.postage === 'free UK delivery' || /free/i.test(l.postage ?? '') ? 'free postage' : l.total !== l.price ? 'incl. postage' : '');
 
 function listingRow(l, w) {
@@ -201,6 +214,10 @@ function listingRow(l, w) {
   const d = deal(l, w);
   if (d) badges.push(`<span class="badge ${d.tier}">${d.tier === 'great' ? 'Great deal' : 'Good deal'} · ${esc(savingText(d))}</span>`);
   if (l.auction) badges.push(`<span class="badge auction">Auction · current bid · ${esc(endsIn(l))}</span>`);
+  if (l.acceptsOffers) {
+    const o = suggestedOffer(l, w);
+    badges.push(`<span class="badge offer">${o ? `Offer ${esc(gbp(o.offer))}${o.total !== o.offer ? ` (${esc(gbp(Math.round(o.total)))} with postage)` : ''}` : 'Accepts offers'}</span>`);
+  }
   if (flagged) badges.push('<span class="badge photo">Looks like your photo</span>');
   if (l.strength === 'strong') badges.push(`<span class="badge strong">Mentions “${esc(l.matchedTerm)}”</span>`);
   if (l.strength === 'possible') badges.push(`<span class="badge possible">Maybe: “${esc(l.matchedTerm)}”</span>`);

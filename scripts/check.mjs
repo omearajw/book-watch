@@ -175,6 +175,7 @@ for (const watch of watches) {
         sellerReviews: listing.sellerReviews ?? null,
         reserved: listing.reserved ?? false,
         auction: listing.auction ?? false,
+        acceptsOffers: listing.acceptsOffers ?? false,
         bids: listing.bids ?? null,
         endsAt: listing.endsAt ?? null,
         photoScore: photo?.score ?? null,

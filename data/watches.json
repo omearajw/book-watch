@@ -135,8 +135,7 @@
       "sites": [
         "ebay",
         "vinted",
-        "overclockers",
-        "ebuyer"
+        "overclockers"
       ],
       "paused": false
     },
@@ -220,8 +219,7 @@
       "sites": [
         "ebay",
         "vinted",
-        "overclockers",
-        "ebuyer"
+        "overclockers"
       ],
       "paused": false
     },
@@ -304,8 +302,7 @@
       "sites": [
         "ebay",
         "vinted",
-        "overclockers",
-        "ebuyer"
+        "overclockers"
       ],
       "paused": false
     },
@@ -389,8 +386,7 @@
       "sites": [
         "ebay",
         "vinted",
-        "overclockers",
-        "ebuyer"
+        "overclockers"
       ],
       "paused": false
     }

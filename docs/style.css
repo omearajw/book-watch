@@ -164,6 +164,7 @@ h2.section-title { font: 600 15px/1.3 var(--sans); margin: 0 0 6px; }
 .badge.great { color: var(--deal); background: var(--deal-bg); }
 .badge.good { color: var(--maybe); background: var(--maybe-bg); }
 .badge.auction { color: var(--muted); background: var(--surface-2); }
+.badge.offer { color: var(--accent); background: none; box-shadow: inset 0 0 0 1px var(--line); }
 .usual { margin: 10px 0 0; font-size: 14px; color: var(--muted); }
 
 /* The best deal has to read at a glance: its own bordered panel above the list, larger photo

@@ -65,6 +65,7 @@ export async function search(query, watch = {}) {
       postage: shipping == null ? 'not included' : shipping === 0 ? 'free UK delivery' : `£${shipping.toFixed(2)} postage`,
       condition: [item.condition, seller].filter(Boolean).join(' · ') || null,
       auction,
+      acceptsOffers: Boolean(item.buyingOptions?.includes('BEST_OFFER')),
       bids: auction ? item.bidCount ?? 0 : null,
       endsAt: auction ? item.itemEndDate ?? null : null,
       url: item.legacyItemId ? `https://www.ebay.co.uk/itm/${item.legacyItemId}` : item.itemWebUrl,
