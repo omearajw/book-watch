@@ -3505,6 +3505,10 @@
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30"
     },
+    "ebay:860191382882": {
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30"
+    },
     "ebay:880086585377": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-30"
@@ -4850,6 +4854,30 @@
     "vinted:10550862007": {
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-30"
+    },
+    "vinted:10550891036": {
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "details": {
+        "description": "Direbound by Sable Sorensen - Paperback version that was released before the special editions. Brand new condition.",
+        "sellerReviews": 92,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/06_0053e_Wpcn8gwots68rCHCEkLfwzXP/f800/a56efcae.webp?s=230ce352bd2fefdf63486ea1b7547961bdc8efa9",
+          "https://images1.vinted.net/t/02_01f03_rnUUQLGZT4jtZQeX2ogy4wQY/f800/a332811e.webp?s=d629a556b1cdf8fa1a2cb8f05271dfabebddc846",
+          "https://images1.vinted.net/t/01_0234b_ZgijjvWG4yb7ps7VhfHAg6Ki/f800/79bb473a.webp?s=2b6fcf083c103f241f447867bc2ab69b72bb5ced"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.12,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 10.45,
+      "alertedAt": "2026-11-30"
     },
     "vinted:10553250532": {
       "firstSeen": "2026-11-28",
