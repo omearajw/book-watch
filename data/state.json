@@ -2053,6 +2053,10 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-30"
     },
+    "ebay:267562082916": {
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30"
+    },
     "ebay:267692409039": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-30"
@@ -5955,6 +5959,10 @@
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30"
     },
+    "vinted:11036543021": {
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30"
+    },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-30"
@@ -6238,6 +6246,32 @@
     "vinted:9709960967": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-30"
+    },
+    "vinted:9715404567": {
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "details": {
+        "description": "Dire bound hard back with foiling and reverse dustjacket - Direbound by sable sorensen hardback Comes with foiling on the hardcover and reverse dustjacket art Condition as seen in photos #specialeditionbooks #sprayededges #fairyloot #illumicrate #owlcrate #hardback #fantasybooks #books #waterstones #Exclusive #owlcrate #hardback #spredges #redesigned furybound",
+        "sellerReviews": 452,
+        "sellerStars": 4.9,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/01_00437_SrrB9zrEUbQuXPt6nK58UqX9/f800/dd01724e.webp?s=0215ecb3301577e929032f4d27900659cea08ff1",
+          "https://images1.vinted.net/t/02_023c3_Lz8vAQqcV1sqe2fjffDL3St2/f800/949461b3.webp?s=e0404b3850ca762d5341ff40474c1e504225f07c",
+          "https://images1.vinted.net/t/02_010dd_UeckpbKEJqhNhUTMzjbSChKk/f800/25083bb4.webp?s=2bc110cdba7f108fca5b08daaa0a16096618acb3",
+          "https://images1.vinted.net/t/04_008a7_JGV9Yxk1t3nUNmDWnAd5Chov/f800/2007e731.webp?s=f7c5c0bf2f7beb2d4eba76ae4c6f3689f647b697",
+          "https://images1.vinted.net/t/06_00355_zXTNa9hzdigNqXWh1JiEMuDb/f800/f7d18e20.webp?s=c5224de63a4316fa6bd4389a703560c03c31dc92"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.58,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 11.2,
+      "alertedAt": "2026-11-30"
     },
     "vinted:9715817720": {
       "firstSeen": "2026-11-28",
