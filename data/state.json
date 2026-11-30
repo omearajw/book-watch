@@ -1180,6 +1180,10 @@
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-11-30"
     },
+    "ebay:147705198623": {
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30"
+    },
     "ebay:155339842453": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-30"
@@ -5809,6 +5813,27 @@
     "vinted:11030892790": {
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30"
+    },
+    "vinted:11032090520": {
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "details": {
+        "description": "Direbound hard back brand new - Excellent condition",
+        "sellerReviews": 749,
+        "sellerStars": 4.9,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/01_00ade_8nhGgB7i5u2JpDPY6rtSf6cD/f800/8132e212.webp?s=ae2d8738a033f6e54fb13ca6d3e0bc8d3c7f39ee",
+          "https://images1.vinted.net/t/06_01ca1_YAwsSd37TGw387xJGYDEc6Dn/f800/1b856b7b.webp?s=3631228a9b5eb1a767845b8c17984875ddb2329b"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.13,
+          "looksLike": false
+        }
+      }
     },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
