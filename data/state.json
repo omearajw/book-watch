@@ -226,7 +226,7 @@
     },
     "amazon:B00200LTIA": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     "amazon:B00260GPRY": {
       "firstSeen": "2026-11-27",
@@ -366,6 +366,10 @@
     },
     "amazon:B07FD2GLV8": {
       "firstSeen": "2026-11-23",
+      "lastSeen": "2026-12-01"
+    },
+    "amazon:B07FD64ZKQ": {
+      "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-01"
     },
     "amazon:B07GTJ2YM5": {
@@ -6148,6 +6152,12 @@
         }
       },
       "alertedPrice": 26.95,
+      "alertedAt": "2026-12-01"
+    },
+    "vinted:11042206778": {
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "alertedPrice": 263.2,
       "alertedAt": "2026-12-01"
     },
     "vinted:5993303450": {
