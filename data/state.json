@@ -4833,6 +4833,30 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-01"
     },
+    "vinted:10223214302": {
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "details": {
+        "description": "Direbound First Edition Trade Paperback by Sable Sorensen - 001 Print - Trade paperback - First Edition print Good condition overall, some nicks to the corners etc as shown in pics",
+        "sellerReviews": 674,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/06_0238f_Wa8Rv5sXM9nmuUtMYVA1JkiQ/f800/770f8015.webp?s=54873b3a24fa2cc04665d4db74a669dbfccdd638",
+          "https://images1.vinted.net/t/05_01e19_ukCT4umPKwCqr5FtCf7euXf9/f800/57bde272.webp?s=dc7b447ab69a9bff166065ddc5f65a34a59d4faa",
+          "https://images1.vinted.net/t/06_00be0_6vPfwGVDhhuT2dBpgYVFNf7S/f800/ff177bec.webp?s=4b803ea812eee8134b56279f7dde275aeebd6af3",
+          "https://images1.vinted.net/t/05_00e8b_3JtCrd5mWpZJJ8eqMjg1bKhC/f800/6f8ebd82.webp?s=31cf914b457117141662d6c72151722cc14de2d9",
+          "https://images1.vinted.net/t/06_019ec_U6KWUef4gP5cpUpAg6YMU1qQ/f800/927d62a7.webp?s=97e21c302bee76b217af775f7ab151a1c15efdb4"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.15,
+          "looksLike": false
+        }
+      }
+    },
     "vinted:10227877165": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-01"
