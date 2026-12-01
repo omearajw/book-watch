@@ -6,7 +6,7 @@
         "ebay": "ok",
         "abebooks": "ok",
         "wob": "ok",
-        "amazon": "ok"
+        "amazon": "blocked"
       },
       "listings": [
         {
@@ -816,7 +816,7 @@
           "price": 8.36,
           "total": 16.45,
           "postage": "£8.09 postage",
-          "condition": "Good · seller 99.9% (33347)",
+          "condition": "Good · seller 99.9% (33349)",
           "url": "https://www.ebay.co.uk/itm/137479198136",
           "image": "https://i.ebayimg.com/images/g/Oa4AAeSwfRFrDcIu/s-l225.jpg",
           "strength": "other",
@@ -1166,7 +1166,7 @@
           "price": 23.99,
           "total": 23.99,
           "postage": "free UK delivery",
-          "condition": "Very Good · seller 99.5% (11998652)",
+          "condition": "Very Good · seller 99.5% (11998660)",
           "url": "https://www.ebay.co.uk/itm/146633413156",
           "image": "https://i.ebayimg.com/images/g/VUAAAeSwbNFpN2X~/s-l225.jpg",
           "strength": "other",
@@ -1591,7 +1591,7 @@
           "price": 33.51,
           "total": 42.87,
           "postage": "£9.36 postage",
-          "condition": "Brand New · seller 99.4% (5842)",
+          "condition": "Brand New · seller 99.4% (5845)",
           "url": "https://www.ebay.co.uk/itm/137471584888",
           "image": "https://i.ebayimg.com/images/g/QLcAAeSwM2drDaXk/s-l225.jpg",
           "strength": "other",
@@ -2984,7 +2984,7 @@
           "price": 520.95,
           "total": 520.95,
           "postage": "free UK delivery",
-          "condition": "Used · seller 98.4% (16505)",
+          "condition": "Used · seller 98.4% (16509)",
           "url": "https://www.ebay.co.uk/itm/388175719160",
           "image": "https://i.ebayimg.com/images/g/WPQAAOSwl6Fn5k5s/s-l225.jpg",
           "strength": "other",
@@ -6402,7 +6402,7 @@
           "price": 1077.35,
           "total": 1077.35,
           "postage": "free UK delivery",
-          "condition": "New · seller 99.8% (19645)",
+          "condition": "New · seller 99.8% (19646)",
           "url": "https://www.ebay.co.uk/itm/880149168261",
           "image": "https://i.ebayimg.com/images/g/OA8AAeSwS8prBXiB/s-l225.jpg",
           "strength": "other",
