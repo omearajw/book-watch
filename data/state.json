@@ -504,7 +504,7 @@
     },
     "amazon:B07YG13TMH": {
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-29"
+      "lastSeen": "2026-12-01"
     },
     "amazon:B07YG15NXD": {
       "firstSeen": "2026-11-23",
@@ -4864,6 +4864,31 @@
       },
       "alertedPrice": 10.15,
       "alertedAt": "2026-11-24"
+    },
+    "vinted:10269146489": {
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "details": {
+        "description": "Direbound - Sable Sorensen - Never read, great condition Tags (Ignore): fairyloot adult ya romantasy the works epic fantasy cosy illumicrate faecrate bookish box darkly arcane society litjoy page & wick smut&sip smut & sip smut and sip page&wick page and wick locked library forbidden wing special limited edition exclusive owlcrate buttertly book club box goldsboro the broken binding waterstones barnes noble eternal embers midnight whispers evernight afterlight probably smut lithaven dreamerwhale leigh bardugo rebecca yarros brandon sanderson brigid kemmerer jennifer I armentrout carissa broadbent sjm sarah j maas stephanie garber r f kuang kerri maniscalco rebecca ross heather fawcett throne of glass acotar a court of thorns roses wings ruin mist fury silver flames frost starlight tower dawn crown midnight heir fire empire storms queen shadows assassins blade crescent city house earth blood sky breath flame shadow fourth wing iron flame onyx storm variation Empyrean series penelope douglas devils night killswitch legacy of gods god of malice god of fury god of wrath god of ruin god of pain god of war fantasy mystic book box rina kent oop out of print cassandra clare quicksilver brimstone callie hart caraval this kingdom will not kill me ouabh once upon a broken heart",
+        "sellerReviews": 43,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/06_01270_RMVw5gMgJ57Kf6xmUD1cb2Mx/f800/f1399b62.webp?s=f9603af45f1492f6d678883d393b504b050730e5",
+          "https://images1.vinted.net/t/02_00a4c_iyVSqnaza6bqbfyryV5PgFhD/f800/f7623585.webp?s=6f12a6da4d84db95d6b6d2aa5369514232ef396f",
+          "https://images1.vinted.net/t/03_0216c_gaYBg7MYbSEgA59JZ55HjmfT/f800/9ece32a1.webp?s=662184acca29e9b7088884c2f020b3e742128686",
+          "https://images1.vinted.net/t/05_018e1_9QTXXf72783Qe4ya3jQsn8TR/f800/90a9b9e6.webp?s=e63382d3b692299bc73c51ec7c32a9226dc260cb"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.14,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 13.3,
+      "alertedAt": "2026-12-01"
     },
     "vinted:10300512287": {
       "firstSeen": "2026-11-28",
