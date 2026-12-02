@@ -3368,6 +3368,29 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-02"
     },
+    "ebay:398369396465": {
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "details": {
+        "description": "\"Direbound\" by Sable Sorensen is a fiction novel from the \"Wolves of Ruin\" series, published independently in paperback format. The first edition of this novel is designed for an adult audience and is in English. With a focus on a compelling narrative, this indie paperback edition offers readers a chance to immerse themselves in the world of the wolves of ruin and experience the unique storytelling of Sable Sorensen.",
+        "photos": [
+          "https://i.ebayimg.com/images/g/nH8AAeSwksBqnrhP/s-l1600.jpg",
+          "https://i.ebayimg.com/images/g/r80AAeSw469qnrhQ/s-l1600.jpg",
+          "https://i.ebayimg.com/images/g/mbkAAeSwuTZqnrhQ/s-l1600.jpg",
+          "https://i.ebayimg.com/images/g/cfUAAeSwqhpqnrhQ/s-l1600.jpg",
+          "https://i.ebayimg.com/images/g/hh4AAeSwBJhqnrhQ/s-l1600.jpg"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.08,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 13.26,
+      "alertedAt": "2026-12-02"
+    },
     "ebay:404386430836": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-02"
