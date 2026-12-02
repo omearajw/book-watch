@@ -2136,6 +2136,10 @@
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02"
     },
+    "ebay:237222257904": {
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02"
+    },
     "ebay:255514216623": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-02"
@@ -4457,7 +4461,7 @@
     },
     "overclockers:FS-PB12-EP": {
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-02"
     },
     "overclockers:FS-PB18-EP": {
       "firstSeen": "2026-11-28",
@@ -4779,8 +4783,20 @@
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-12-02"
     },
+    "overclockers:LAP-PIN-09378": {
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02"
+    },
     "overclockers:LAP-PIN-09379": {
       "firstSeen": "2026-11-30",
+      "lastSeen": "2026-12-02"
+    },
+    "overclockers:LAP-PIN-09380": {
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02"
+    },
+    "overclockers:LAP-PIN-09381": {
+      "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02"
     },
     "overclockers:LAP-PIN-09382": {
