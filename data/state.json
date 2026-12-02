@@ -5276,14 +5276,44 @@
     },
     "vinted:10370086236": {
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-02"
     },
     "vinted:10372884317": {
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-24"
     },
+    "vinted:10384545543": {
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "details": {
+        "description": "Signed and numbered Goldsboro Direbound - Never read and has a small mark in sprayed edge (see pictures)",
+        "sellerReviews": 212,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/06_01476_hcMt6vtKLLsFx2RMYXAP34Ge/f800/c2ec4754.webp?s=0d7f1c6646a8d5ec5710d968bad33df3ca79bb8e",
+          "https://images1.vinted.net/t/04_02100_AgPFqNwaz4ejEi5yvQVmv2Bw/f800/e47ee9ae.webp?s=54620a65f3471f03db6aa77d87edf7d235dfc552",
+          "https://images1.vinted.net/t/01_00c1c_SSgvftsqr61xd9bh2Tsz1Fwn/f800/73325240.webp?s=05141ce5c6901926c57bef9288468a2d2cf7e026",
+          "https://images1.vinted.net/t/01_0009d_iuFwniWoTKy1QjY18cDBS6EH/f800/663c7847.webp?s=9bf91bbe1177fca6a3e19eec703c450e4c0a4553",
+          "https://images1.vinted.net/t/06_0261d_mkmQmqtbw2YmDj63FVjZW1M4/f800/91692c0e.webp?s=a2f9935d0c247fc027ffb6440ccf0da0df72d46a"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.36,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 37.45,
+      "alertedAt": "2026-12-02"
+    },
     "vinted:10387323212": {
       "firstSeen": "2026-11-23",
+      "lastSeen": "2026-12-02"
+    },
+    "vinted:10397067004": {
+      "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02"
     },
     "vinted:10404320561": {
