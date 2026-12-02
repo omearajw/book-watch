@@ -320,7 +320,7 @@
     },
     "amazon:B00260GPS8": {
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-12-02"
     },
     "amazon:B002A6CMGW": {
       "firstSeen": "2026-11-23",
@@ -2009,6 +2009,10 @@
     },
     "ebay:206738963675": {
       "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-02"
+    },
+    "ebay:206742265827": {
+      "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02"
     },
     "ebay:224885563668": {
@@ -4813,6 +4817,14 @@
     },
     "overclockers:LAP-OCG-04457": {
       "firstSeen": "2026-11-28",
+      "lastSeen": "2026-12-02"
+    },
+    "overclockers:LAP-PIN-05960": {
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02"
+    },
+    "overclockers:LAP-PIN-05962": {
+      "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02"
     },
     "overclockers:LAP-PIN-08071": {
