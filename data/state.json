@@ -5292,7 +5292,29 @@
     },
     "vinted:10519382353": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-02",
+      "details": {
+        "description": "Direbound Special Edition - Hardcover special edition",
+        "sellerReviews": 16,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/04_00877_MQva3LdCfcgVXeFphoSpCdGN/f800/bb665c9e.webp?s=4daaf036b0efdef4d23289a8e9ff499ad8436359",
+          "https://images1.vinted.net/t/06_019b7_cb2uKZbB8JpgEtzNn4dFmr6s/f800/2ccb408c.webp?s=a3510f4b657d0168081528830f19e9be6ff9e148",
+          "https://images1.vinted.net/t/03_01a15_XsRaK8ee7zJWZSxtZ4hPTKMF/f800/91f6fc21.webp?s=cc17ed569327cecf250ee7f9c7f2abf267fbca65",
+          "https://images1.vinted.net/t/06_0057c_Rwqefrh3o5VJEBfL9gopKaHn/f800/6f3fb16f.webp?s=7c141fec8e6ce6fd289554d658799968eada4b2b",
+          "https://images1.vinted.net/t/05_0196c_hmXbdquR5wNdVxenqerJA8sC/f800/24b7d28f.webp?s=316eb3cd8861828811434b73ebc1fe37802ab43d"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.08,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 38.52,
+      "alertedAt": "2026-12-02"
     },
     "vinted:10524311103": {
       "firstSeen": "2026-11-23",
