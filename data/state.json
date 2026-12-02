@@ -4553,7 +4553,7 @@
     },
     "overclockers:GRA-ASU-05003": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-02"
     },
     "overclockers:GRA-ASU-05203": {
       "firstSeen": "2026-11-30",
@@ -6812,6 +6812,31 @@
     "vinted:11058570243": {
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02"
+    },
+    "vinted:11059506067": {
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "details": {
+        "description": "Direbound signed edition not sprayed edge - Not sprayed edge just signed Never been read",
+        "sellerReviews": 109,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/01_008d4_89Pxn9EYajrn3GpMjFcffXWK/f800/aa03c27c.webp?s=fca23fd20193d102d6f2014fca997daa5842d01b",
+          "https://images1.vinted.net/t/01_00e8c_cBBBrDDhfmjCGB5Ls6Nm2TG4/f800/945ea405.webp?s=2ac2b50f202fff357066c92516ec9ac2d665e73b",
+          "https://images1.vinted.net/t/05_005ae_YABsC7efhdzz14apHfvbG126/f800/8fa9e4fe.webp?s=f43795434272b59e8f282331d243216df11fad5c",
+          "https://images1.vinted.net/t/03_00845_zVdwrWD658URbJC3s85wzf9C/f800/a3b5cfe7.webp?s=2110230af2077f109da346f33069dce095a81883"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.4,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 9.1,
+      "alertedAt": "2026-12-02"
     },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
