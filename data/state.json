@@ -6535,6 +6535,27 @@
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30"
     },
+    "vinted:11027583486": {
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "details": {
+        "description": "Direbound - Read once",
+        "sellerReviews": 0,
+        "sellerStars": 0,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/06_00352_o27MV1Msj4G6MRz6uxYaksYS/f800/6ddb9d1b.webp?s=ce1c6b32a8c7709d2943bf9dba213d518a263bd0",
+          "https://images1.vinted.net/t/01_026fc_Nw65xMP4W7YEYLBEgjfHGQys/f800/ce8b31dc.webp?s=f814422f39f338e038810ab3810e938b071cda7d"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.12,
+          "looksLike": false
+        }
+      }
+    },
     "vinted:11029160239": {
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30",
