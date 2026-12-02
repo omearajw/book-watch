@@ -2103,6 +2103,10 @@
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-02"
     },
+    "ebay:227643691561": {
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02"
+    },
     "ebay:236220437410": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-02"
@@ -5192,6 +5196,30 @@
       },
       "alertedPrice": 13.3,
       "alertedAt": "2026-12-01"
+    },
+    "vinted:10299894915": {
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "details": {
+        "description": "Indie Direbound paperback - This one has NOT been read. Little shelf wear. Stamped as pictured.",
+        "sellerReviews": 223,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/05_00c2f_q2myfmSp5pZiTMmoohYUgUtX/f800/27d2360d.webp?s=7d0a0a69c439ec8cf6802cd76a895dd9d636851c",
+          "https://images1.vinted.net/t/04_00beb_bzrer6sjKzHYhdX3KARiVVTM/f800/4cebcfc0.webp?s=1550da9847c49925420889603f983806a881ad8e",
+          "https://images1.vinted.net/t/06_02628_GPf94jizAAHrPi2bSkew5tU3/f800/caf2df8d.webp?s=1dd975dc3c4af4944084e7006c59f12ed54641eb",
+          "https://images1.vinted.net/t/06_01388_HnPSVnCmomfSEuJykJZq1Y48/f800/e8b64055.webp?s=02cb5143348748087ce430acaddc2816605e4520",
+          "https://images1.vinted.net/t/06_01cb3_Ebm9GZtp7QXcxpJnf9uojJN3/f800/075258c2.webp?s=1aeff7cc6d08b13880ffbea9f9ed6765ab669818"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.07,
+          "looksLike": false
+        }
+      }
     },
     "vinted:10300512287": {
       "firstSeen": "2026-11-28",
