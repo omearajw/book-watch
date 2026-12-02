@@ -6751,6 +6751,28 @@
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02"
     },
+    "vinted:11058007314": {
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "details": {
+        "description": "Direbound Hard Back Unread - Brand new Listened to the audio instead",
+        "sellerReviews": 200,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/01_004db_eAXzSedZD8XkWQYkwaNWrdxP/f800/8bdb7df7.webp?s=15a27fb6c520d7ec8ed9dcb69a38604b02cb2199",
+          "https://images1.vinted.net/t/02_01dee_8myPWMK77VLj5e1XrGap6HoP/f800/d93ad13a.webp?s=89474fffa62b15b0c5ed973988b39d4ba587d0ce",
+          "https://images1.vinted.net/t/06_01760_gu7jsdgQ2DqDbg44xzqH5U3n/f800/90e6b2e8.webp?s=8172906160ac4215dade5adacc25b2e88eeb17a5"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.12,
+          "looksLike": false
+        }
+      }
+    },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-02"
