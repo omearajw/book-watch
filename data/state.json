@@ -1538,6 +1538,10 @@
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03"
     },
+    "ebay:168903138740": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03"
+    },
     "ebay:175911010736": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-03"
@@ -7295,6 +7299,29 @@
     "vinted:11075714733": {
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03"
+    },
+    "vinted:11077466261": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "details": {
+        "description": "Direbound US Deluxe Edition - Direbound US Deluxe edition. Brand new and unread. Has been sat on the shelf so may show signs of light shelf wear but perfect otherwise. Just clearing some space ✨ Check out my other listings!",
+        "sellerReviews": 5,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/05_00a3f_qJBNeKHtBjkbxjJMPKeH1mJC/f800/1a837119.webp?s=b67fcec9663008fdab173ed66739be740bf8318a",
+          "https://images1.vinted.net/t/02_00aba_XmZ1o1wvNLf7ckbwXtUknATN/f800/603bd2f2.webp?s=a1d5f7d116879894328e259853b0cd476f7f1256",
+          "https://images1.vinted.net/t/01_025eb_j4T2TXtyx3V5zKB3HuZg7NGG/f800/b5d5b461.webp?s=2ee692a71f3b7119b00dd32a92453cfff701a34a",
+          "https://images1.vinted.net/t/02_01bf4_z28jhk5DJ3S8pNJgvFAaPT6x/f800/73a55cfc.webp?s=ee586e3bd7b67addf607c5bcdb9a0f732a7760e6"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.13,
+          "looksLike": false
+        }
+      }
     },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
