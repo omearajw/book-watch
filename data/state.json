@@ -306,6 +306,10 @@
       "firstSeen": "2026-11-27",
       "lastSeen": "2026-11-27"
     },
+    "amazon:B001C3P1CQ": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03"
+    },
     "amazon:B001DC7LNI": {
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-12-01"
@@ -4354,6 +4358,10 @@
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03"
     },
+    "ebay:920213784817": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03"
+    },
     "ebay:940009506614": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-03"
@@ -4946,7 +4954,7 @@
     },
     "overclockers:GRA-PWC-04020": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-03"
     },
     "overclockers:GRA-PWC-04825": {
       "firstSeen": "2026-11-28",
@@ -7199,6 +7207,10 @@
       "lastSeen": "2026-12-02"
     },
     "vinted:11069202575": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03"
+    },
+    "vinted:11070934011": {
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03"
     },
