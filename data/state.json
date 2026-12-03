@@ -594,6 +594,10 @@
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-12-03"
     },
+    "amazon:B0F8P8RC7L": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03"
+    },
     "amazon:B0F9YPV7NV": {
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-11-25"
@@ -644,7 +648,7 @@
     },
     "ebay:115225215879": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-29"
+      "lastSeen": "2026-12-03"
     },
     "ebay:116018812039": {
       "firstSeen": "2026-11-28",
@@ -724,7 +728,7 @@
     },
     "ebay:117547321992": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-03"
     },
     "ebay:117547322008": {
       "firstSeen": "2026-11-29",
@@ -732,7 +736,7 @@
     },
     "ebay:117547322020": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-03"
     },
     "ebay:117547322068": {
       "firstSeen": "2026-11-28",
@@ -1542,6 +1546,10 @@
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03"
     },
+    "ebay:175073603924": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03"
+    },
     "ebay:175911010736": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-03"
@@ -1963,6 +1971,10 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-03"
     },
+    "ebay:205037538772": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03"
+    },
     "ebay:205199751994": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-03"
@@ -2295,6 +2307,10 @@
     },
     "ebay:257829657510": {
       "firstSeen": "2026-11-28",
+      "lastSeen": "2026-12-03"
+    },
+    "ebay:257842005535": {
+      "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03"
     },
     "ebay:257863928996": {
@@ -3306,6 +3322,10 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-03"
     },
+    "ebay:384845263572": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03"
+    },
     "ebay:385248164692": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-03"
@@ -3320,7 +3340,7 @@
     },
     "ebay:387490167538": {
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-03"
     },
     "ebay:387684374551": {
       "firstSeen": "2026-11-28",
@@ -3414,6 +3434,10 @@
     },
     "ebay:394326319686": {
       "firstSeen": "2026-11-28",
+      "lastSeen": "2026-12-03"
+    },
+    "ebay:394953492666": {
+      "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03"
     },
     "ebay:396923626826": {
@@ -5298,6 +5322,32 @@
     "vinted:10120440120": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-03"
+    },
+    "vinted:10149337407": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "details": {
+        "description": "Dire Bound - Signed hardback edition of Direbound by Sable Sorensen. Never read, slight ned to top corner visible from tje inside of the cover.",
+        "sellerReviews": 543,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/02_025a7_2AdrZc5K57KFDVXVAtQ4gfjx/f800/d046fe21.webp?s=4ed4c1f8d3209fb0e83ed18102b10f80818bd980",
+          "https://images1.vinted.net/t/03_00e83_Q4VasUHQyrRxBUBbFHok8nrp/f800/14bf1d88.webp?s=8dd1cbfc9e95b4deffa83e430ed42fff0f8a2695",
+          "https://images1.vinted.net/t/02_005b1_14mRkV1JabBrQAb8FB12o3fB/f800/2364099c.webp?s=0801af7e7808033e8659168c1f9a37d2f20067bc",
+          "https://images1.vinted.net/t/06_01c87_N9VEDF6bMuwS9bg9C9LdQMF9/f800/3a4a46a9.webp?s=999254f3ccb20beb9ea53c8d6427b6aded2d69ad",
+          "https://images1.vinted.net/t/04_00c10_FFFUXAgoBXMDim95jvFRXJtm/f800/2cb0c8a8.webp?s=eaa66717f0df9654367a8e08a73d20c88305df5e"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.14,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 17.5,
+      "alertedAt": "2026-12-03"
     },
     "vinted:10152910167": {
       "firstSeen": "2026-11-23",
