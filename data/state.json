@@ -368,7 +368,7 @@
     },
     "amazon:B004HXF5ZG": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-03"
     },
     "amazon:B005YGER3Q": {
       "firstSeen": "2026-11-27",
@@ -464,6 +464,10 @@
     },
     "amazon:B07GTJ2YM5": {
       "firstSeen": "2026-11-23",
+      "lastSeen": "2026-12-03"
+    },
+    "amazon:B07GTJD7NG": {
+      "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03"
     },
     "amazon:B07HHFKFGV": {
@@ -2037,7 +2041,7 @@
     },
     "ebay:224885563668": {
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-03"
     },
     "ebay:225188285894": {
       "firstSeen": "2026-11-28",
@@ -3005,7 +3009,7 @@
     },
     "ebay:366190666236": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-03"
     },
     "ebay:366402800850": {
       "firstSeen": "2026-11-28",
@@ -5260,7 +5264,7 @@
     },
     "vinted:10299894915": {
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "details": {
         "description": "Indie Direbound paperback - This one has NOT been read. Little shelf wear. Stamped as pictured.",
         "sellerReviews": 223,
