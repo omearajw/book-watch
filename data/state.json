@@ -3404,6 +3404,10 @@
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-04"
     },
+    "ebay:377703329964": {
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04"
+    },
     "ebay:384691822597": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-04"
@@ -7554,6 +7558,30 @@
     "vinted:11081044274": {
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04"
+    },
+    "vinted:11083706439": {
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "details": {
+        "description": "Direbound by Sable Sorenson - Never read Cover sleeve art work",
+        "sellerReviews": 184,
+        "sellerStars": 3.9,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/05_01835_ZSwKqgQw8uMSDJ9yeRaMfXf4/f800/bcc90fc3.webp?s=258e810d4241d55ca24ac7d0c8899c60b534bff9",
+          "https://images1.vinted.net/t/06_0239a_RwaLSdEo3NKfJ4d63eBC11bw/f800/162e0574.webp?s=84a2da96bdf502e260356c2be9174a8eb7502c0b",
+          "https://images1.vinted.net/t/01_00cb9_JZuHC6NwpskuMz3U7DDbjrYi/f800/7383bf8d.webp?s=263cfa339ac513423917d9cb8269ecdc2e2df809",
+          "https://images1.vinted.net/t/06_00399_FJbBzYJBgGw8hnK7xYXsxrq7/f800/7d061575.webp?s=b9c121777c58ca6dddd1c9757cc3a1f257005509",
+          "https://images1.vinted.net/t/06_021f2_ChugzeRUrXugxuxSeG24N2Jk/f800/045103ed.webp?s=8c1335ea533ec63cd9780aa0aa874fd7221b93ed"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.64,
+          "looksLike": false
+        }
+      }
     },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
