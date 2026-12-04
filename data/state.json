@@ -2165,6 +2165,10 @@
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02"
     },
+    "ebay:206746258038": {
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04"
+    },
     "ebay:206746562723": {
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04"
@@ -2469,6 +2473,10 @@
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04"
     },
+    "ebay:257885474881": {
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04"
+    },
     "ebay:265456121268": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-04"
@@ -2560,6 +2568,10 @@
       "lastSeen": "2026-12-01"
     },
     "ebay:267862813757": {
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04"
+    },
+    "ebay:267863610172": {
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04"
     },
@@ -3925,6 +3937,10 @@
       "lastSeen": "2026-12-04"
     },
     "ebay:407410140312": {
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04"
+    },
+    "ebay:407411367420": {
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04"
     },
@@ -8267,6 +8283,30 @@
     "vinted:9932681348": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-04"
+    },
+    "vinted:9953263332": {
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "details": {
+        "description": "Direbound by Sable Sorenson - OOP Indie Edition - Direbound by Sable Sorenson - OOP Indie Edition Never read",
+        "sellerReviews": 98,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/02_01839_WtWrSAo4TPhu6kHPAZPD6LTF/f800/f9cf54fd.webp?s=265511704a7ab7d741c7f18a0d9df20945b5f4da",
+          "https://images1.vinted.net/t/04_002d9_PzkuLZf8QnuKjoL6RV5ja9kt/f800/1022944f.webp?s=a138406d0a55c9752a42e9c372dfd67a95ec7b2a",
+          "https://images1.vinted.net/t/06_023e8_M8rt4k3Bp8QaJ53diu2msS8N/f800/7d817de2.webp?s=d311ff5953772ce1a6623caeb8851d430a6d50cc",
+          "https://images1.vinted.net/t/06_00066_wE1eqTfhzpjhQ1yLd347Wwa6/f800/32a8d33f.webp?s=f03fb816de19763ea4e32274f2f8daa6909ef54b",
+          "https://images1.vinted.net/t/02_0241e_rWyip3mrwkzgbndJ7apRurLP/f800/0cd3bda1.webp?s=19f59e110ffe067af3ceb731dd44ca9550aad121"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.08,
+          "looksLike": false
+        }
+      }
     },
     "vinted:9964090703": {
       "firstSeen": "2026-11-23",
