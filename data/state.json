@@ -210,6 +210,12 @@
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-01"
     },
+    "abebooks:32536319325": {
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "alertedPrice": 6.9,
+      "alertedAt": "2026-12-04"
+    },
     "abebooks:32541685192": {
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-12-04"
@@ -648,7 +654,7 @@
     },
     "ebay:115225215879": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-03"
+      "lastSeen": "2026-12-04"
     },
     "ebay:116018812039": {
       "firstSeen": "2026-11-28",
@@ -728,7 +734,7 @@
     },
     "ebay:117547321992": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-03"
+      "lastSeen": "2026-12-04"
     },
     "ebay:117547322008": {
       "firstSeen": "2026-11-29",
@@ -736,7 +742,7 @@
     },
     "ebay:117547322020": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-03"
+      "lastSeen": "2026-12-04"
     },
     "ebay:117547322068": {
       "firstSeen": "2026-11-28",
@@ -1300,7 +1306,7 @@
     },
     "ebay:147138668713": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-03"
+      "lastSeen": "2026-12-04"
     },
     "ebay:147504302032": {
       "firstSeen": "2026-11-28",
@@ -1548,7 +1554,7 @@
     },
     "ebay:175073603924": {
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03"
+      "lastSeen": "2026-12-04"
     },
     "ebay:175911010736": {
       "firstSeen": "2026-11-28",
@@ -1973,7 +1979,7 @@
     },
     "ebay:205037538772": {
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03"
+      "lastSeen": "2026-12-04"
     },
     "ebay:205199751994": {
       "firstSeen": "2026-11-28",
@@ -2311,7 +2317,7 @@
     },
     "ebay:257842005535": {
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03"
+      "lastSeen": "2026-12-04"
     },
     "ebay:257863928996": {
       "firstSeen": "2026-11-28",
@@ -3107,7 +3113,7 @@
     },
     "ebay:366190665061": {
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-03"
+      "lastSeen": "2026-12-04"
     },
     "ebay:366190666236": {
       "firstSeen": "2026-11-28",
@@ -3344,7 +3350,7 @@
     },
     "ebay:387490167538": {
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-03"
+      "lastSeen": "2026-12-04"
     },
     "ebay:387684374551": {
       "firstSeen": "2026-11-28",
@@ -3442,11 +3448,11 @@
     },
     "ebay:394953492666": {
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03"
+      "lastSeen": "2026-12-04"
     },
     "ebay:396923626826": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-03"
+      "lastSeen": "2026-12-04"
     },
     "ebay:397147049356": {
       "firstSeen": "2026-11-28",
@@ -5427,7 +5433,7 @@
     },
     "vinted:10223214302": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "details": {
         "description": "Direbound First Edition Trade Paperback by Sable Sorensen - 001 Print - Trade paperback - First Edition print Good condition overall, some nicks to the corners etc as shown in pics",
         "sellerReviews": 674,
@@ -5459,7 +5465,7 @@
     },
     "vinted:10241783498": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "details": {
         "description": "DIrebound Hardback - Read 180 pages and then found the sprayed edge version I was after! Pretty much brand new",
         "sellerReviews": 170,
@@ -5623,7 +5629,7 @@
     },
     "vinted:10387323212": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-03"
+      "lastSeen": "2026-12-04"
     },
     "vinted:10397067004": {
       "firstSeen": "2026-12-02",
@@ -5631,7 +5637,7 @@
     },
     "vinted:10404320561": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-03"
+      "lastSeen": "2026-12-04"
     },
     "vinted:10409636417": {
       "firstSeen": "2026-11-23",
