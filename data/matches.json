@@ -6,7 +6,7 @@
         "ebay": "ok",
         "abebooks": "ok",
         "wob": "ok",
-        "amazon": "ok"
+        "amazon": "blocked"
       },
       "listings": [
         {
@@ -1691,7 +1691,7 @@
           "price": 33.72,
           "total": 43.14,
           "postage": "£9.42 postage",
-          "condition": "Brand New · seller 99.4% (5939)",
+          "condition": "Brand New · seller 99.4% (5940)",
           "url": "https://www.ebay.co.uk/itm/137471584888",
           "image": "https://i.ebayimg.com/images/g/1bAAAeSwkr9rEZb2/s-l225.jpg",
           "strength": "other",
@@ -2959,7 +2959,7 @@
           "price": 519,
           "total": 519,
           "postage": "free UK delivery",
-          "condition": "Excellent - Refurbished · seller 99.8% (76269)",
+          "condition": "Excellent - Refurbished · seller 99.8% (76271)",
           "url": "https://www.ebay.co.uk/itm/147504302032",
           "image": "https://i.ebayimg.com/images/g/C3MAAeSwondq4xX3/s-l225.jpg",
           "strength": "other",
@@ -2984,7 +2984,7 @@
           "price": 519,
           "total": 519,
           "postage": "free UK delivery",
-          "condition": "Excellent - Refurbished · seller 99.8% (76269)",
+          "condition": "Excellent - Refurbished · seller 99.8% (76271)",
           "url": "https://www.ebay.co.uk/itm/406975484982",
           "image": "https://i.ebayimg.com/images/g/zCQAAeSwmP5qv7R3/s-l225.jpg",
           "strength": "other",
@@ -5527,7 +5527,7 @@
           "price": 799.99,
           "total": 799.99,
           "postage": "free UK delivery",
-          "condition": "Opened – never used · seller 99.9% (129768)",
+          "condition": "Opened – never used · seller 99.9% (129771)",
           "url": "https://www.ebay.co.uk/itm/840185608234",
           "image": "https://i.ebayimg.com/images/g/9NAAAeSwGl5rEDTd/s-l225.jpg",
           "strength": "other",
@@ -6452,7 +6452,7 @@
           "price": 1077.35,
           "total": 1077.35,
           "postage": "free UK delivery",
-          "condition": "New · seller 99.8% (19773)",
+          "condition": "New · seller 99.8% (19775)",
           "url": "https://www.ebay.co.uk/itm/880149168261",
           "image": "https://i.ebayimg.com/images/g/OA8AAeSwS8prBXiB/s-l225.jpg",
           "strength": "other",
