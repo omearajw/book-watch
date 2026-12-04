@@ -2461,6 +2461,10 @@
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04"
     },
+    "ebay:257885076131": {
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04"
+    },
     "ebay:265456121268": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-04"
@@ -5520,6 +5524,32 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-29"
     },
+    "vinted:10036344665": {
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "details": {
+        "description": "Direbound by Sable Sorenson - Hardback, brand new unread,signed Waterstones exclusive edition of Direbound by Sable Sorenson",
+        "sellerReviews": 16,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/06_02364_LBV5Enzvk8tVf7vAf3zs7C8k/f800/4934ff4b.webp?s=b17e1f938871ae827760f80eb2eb564ceafe2a20",
+          "https://images1.vinted.net/t/02_0190f_J2DK82ibF2Yiqm6v2oKmMWxM/f800/a562dcf4.webp?s=261425689becf92b1165a0c4c06840d8bc8259b2",
+          "https://images1.vinted.net/t/05_00a55_xeeWKHbp778veJAGC2iWGKLo/f800/ff86bbc3.webp?s=ec2daaf8a5192d557de16d692ab775044aa1bd4d",
+          "https://images1.vinted.net/t/06_0025c_88kKmeWKN65TupDiv5KZFDdm/f800/2a40a076.webp?s=1861d8c11f2c6ec90bbc7711bc83e86b916e38ec",
+          "https://images1.vinted.net/t/03_017b2_bn4mbfJV46KxP1zGTP9p4w4b/f800/4e33f455.webp?s=7b8dd550f15aee2e0c731a3122714ec26ebabd9b"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.63,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 28,
+      "alertedAt": "2026-12-04"
+    },
     "vinted:10047271601": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-04"
@@ -8158,6 +8188,30 @@
         "sellerReviews": 139,
         "sellerStars": 5,
         "reserved": false
+      }
+    },
+    "vinted:9965447935": {
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "details": {
+        "description": "Direbound, first print run, hardback, Sable Sorensen - Unread First print run Hardback Direbound sable Sorensen.",
+        "sellerReviews": 52,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/06_02140_19RwSqLw6uoKjwvVJh8sXkGq/f800/520b79d1.webp?s=0a11ab77e3c39bd0ea872619906c171fe60c15b2",
+          "https://images1.vinted.net/t/02_00d8f_KsqubhUaYn5RcHN11k9MYwhg/f800/15d587c7.webp?s=121a67b2304c2856a871839323718824272e1cf4",
+          "https://images1.vinted.net/t/01_00714_wH42FuQyaevkhBEc5hWjqxyv/f800/ac84be2c.webp?s=a1af31275b8fb6858de239a6f449bbe1857cc6fe",
+          "https://images1.vinted.net/t/05_009d7_JAhUvGWKNYHj2SxRERSnAH5s/f800/1ebaa643.webp?s=b1463d72fcb6e95b9555282e144cf2c9b899e45f",
+          "https://images1.vinted.net/t/06_00a54_Nu8UBBWmQLEMhJom1Fco9jUq/f800/d0553001.webp?s=226d9cecf78d1aa5ab18d9770887fe06d49f6b48"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.27,
+          "looksLike": false
+        }
       }
     },
     "vinted:9985027045": {
