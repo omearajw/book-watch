@@ -4126,6 +4126,10 @@
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04"
     },
+    "ebay:801003681318": {
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04"
+    },
     "ebay:820074030532": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-04"
@@ -7978,6 +7982,10 @@
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04"
     },
+    "vinted:11089894383": {
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04"
+    },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-04"
@@ -8258,6 +8266,32 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-04"
     },
+    "vinted:9702314703": {
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "details": {
+        "description": "Direbound - sable sorenson (hardback) - First in A wolves of Ruin series Check pictures for good look Read once and kept on shelf but replaced with special edition",
+        "sellerReviews": 347,
+        "sellerStars": 4.9,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/01_0116b_kMSthWx7v8KMEjrvnqh8qBRj/f800/53c03709.webp?s=2390c674c6edb2284fc2cc1b5fc0d9eb28525410",
+          "https://images1.vinted.net/t/05_00c30_qqn1AQfotXk3EGA2g3ARe4pm/f800/c1ee8771.webp?s=62eecb2dfe035caa0a788f2daa122d79f11c6613",
+          "https://images1.vinted.net/t/01_00d0b_GMDJoVh93YeFvkHpsYAoi4Z1/f800/f2c077c5.webp?s=41ee3dcd6d1586c2c4f8cffa4578d3a1703c0722",
+          "https://images1.vinted.net/t/02_011b1_AZeLEw89E5Rs3nConCAViYqw/f800/8c7cbfc0.webp?s=c7de43d56953fc4c35591d48491fe8356b319e33",
+          "https://images1.vinted.net/t/01_013d2_CS3UoZDCgBoUCtTjTsgDRLKD/f800/5aa9e650.webp?s=b3dc8571bffe4039234de65d21031fc15ed73c1a"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.14,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 8.05,
+      "alertedAt": "2026-12-04"
+    },
     "vinted:9708051637": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-04"
@@ -8307,6 +8341,26 @@
     "vinted:9748961031": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-04"
+    },
+    "vinted:9806511133": {
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "details": {
+        "description": "Direbound badges - From publisher at YALC",
+        "sellerReviews": 275,
+        "sellerStars": 4.9,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/01_0152c_eAkyCtajszkrekD4QqAG2sqP/f800/7e470f52.webp?s=f715d88682b6f1e7801ef57250b9fe1a7e3a12a4"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.16,
+          "looksLike": false
+        }
+      }
     },
     "vinted:9836987880": {
       "firstSeen": "2026-11-28",
