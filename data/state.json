@@ -2173,6 +2173,10 @@
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04"
     },
+    "ebay:206746695405": {
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04"
+    },
     "ebay:224885563668": {
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-12-04"
@@ -2642,10 +2646,18 @@
     },
     "ebay:287368066446": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-04"
+    },
+    "ebay:287368066451": {
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04"
     },
     "ebay:287368066487": {
       "firstSeen": "2026-11-28",
+      "lastSeen": "2026-12-04"
+    },
+    "ebay:287368066500": {
+      "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04"
     },
     "ebay:287368066515": {
@@ -2678,6 +2690,10 @@
     },
     "ebay:287439327816": {
       "firstSeen": "2026-11-28",
+      "lastSeen": "2026-12-04"
+    },
+    "ebay:287439327823": {
+      "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04"
     },
     "ebay:287480095613": {
@@ -3071,8 +3087,20 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-02"
     },
+    "ebay:336581514197": {
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04"
+    },
     "ebay:336603589714": {
       "firstSeen": "2026-11-24",
+      "lastSeen": "2026-12-04"
+    },
+    "ebay:336616191290": {
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04"
+    },
+    "ebay:336668320297": {
+      "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04"
     },
     "ebay:336669278861": {
@@ -5739,6 +5767,30 @@
         "direbound-fairyloot": {
           "refs": "9e4dbe8d02201d65",
           "score": 0.11,
+          "looksLike": false
+        }
+      }
+    },
+    "vinted:10161380224": {
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "details": {
+        "description": "Dire Bound OOP Indie - Paperback OOP indie copy of Direbound. Has a small scuff on the side as can be seen in photos. Other than that great condition",
+        "sellerReviews": 52,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/02_024c3_KqasPJ6zL14Sk8fDU7FxGmzF/f800/21de9b7f.webp?s=0cb499da15e63467cad70499d3791271fc577b94",
+          "https://images1.vinted.net/t/05_0072a_rpJdt8bBwZp4fGpqqeTbUe55/f800/ad448fb2.webp?s=58dd9981ff5d4468466c3f05ea85e0ac790764ff",
+          "https://images1.vinted.net/t/03_0175b_vz7jXThCArugyGbStCoP1T5Z/f800/fba58300.webp?s=7b1037e7e493ba86ef0372dc68cb09ad9027a671",
+          "https://images1.vinted.net/t/01_02494_y1utDw9cfNe496S8xxFZVrS3/f800/adc905cb.webp?s=384b1e0a24c9ad0bd4579cf86461871f02aad6f3",
+          "https://images1.vinted.net/t/02_0135d_NRPbAsp9R4CMQUDVxrvPRGux/f800/a87fcd72.webp?s=55f19430a0a18c1dc5cfdd2bed4dab91381c8ddf"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.1,
           "looksLike": false
         }
       }
