@@ -2037,6 +2037,23 @@
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-05"
     },
+    "ebay:198846595803": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "details": {
+        "description": "DIREBOUND (Wolves of Ruin) Trilogie, ISBN 3442302439, ISBN-13 9783442302437, Like New Used, Free P&P in the UK",
+        "photos": [
+          "https://i.ebayimg.com/images/g/PKYAAeSwG6NrE-52/s-l1600.jpg"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.02,
+          "looksLike": false
+        }
+      }
+    },
     "ebay:203691035385": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-05"
@@ -4171,6 +4188,23 @@
     "ebay:801005798718": {
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-05"
+    },
+    "ebay:801005832800": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "details": {
+        "description": "DIREBOUND (Wolves of Ruin) Trilogie, ISBN 3442302439, ISBN-13 9783442302437, Brand New, Free P&P in the UK",
+        "photos": [
+          "https://i.ebayimg.com/images/g/TVkAAeSw4C1rE-6B/s-l1600.jpg"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.02,
+          "looksLike": false
+        }
+      }
     },
     "ebay:820074030532": {
       "firstSeen": "2026-11-28",
