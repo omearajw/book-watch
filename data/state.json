@@ -5745,6 +5745,29 @@
         }
       }
     },
+    "vinted:10112584136": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "details": {
+        "description": "Out of Print Indie Direbound by Sable Sorensen - Out of print indie paperback edition of Direbound by Sable Sorensen Unread.",
+        "sellerReviews": 62,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/04_0199c_DP7dxkgWRJoWkr3Su5bypEUb/f800/a5767e2a.webp?s=fd0ea6c3d5d19e36832f3cf5172321670c4b6873",
+          "https://images1.vinted.net/t/05_01757_bEB7KvvnRVijYusq5ATtE9A5/f800/e47b96e7.webp?s=9ac21740b207d972819f54359742ab1badb8bd0f",
+          "https://images1.vinted.net/t/02_01a37_czMMYXrBQWsezVLjna4wtpSN/f800/258208a5.webp?s=4e512c318354a1152a0aa6e1761ba473cd69e229",
+          "https://images1.vinted.net/t/02_02395_VR3zLWB2gW1GVzvHabX8D4d1/f800/868a4ca3.webp?s=c41b0d39f188f6bb09e02c336dd67da782fcfba5"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.11,
+          "looksLike": false
+        }
+      }
+    },
     "vinted:10118016529": {
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-12-05"
@@ -5782,7 +5805,7 @@
     },
     "vinted:10144452209": {
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-05"
     },
     "vinted:10146230679": {
       "firstSeen": "2026-12-04",
@@ -8430,7 +8453,7 @@
     },
     "vinted:9953263332": {
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "details": {
         "description": "Direbound by Sable Sorenson - OOP Indie Edition - Direbound by Sable Sorenson - OOP Indie Edition Never read",
         "sellerReviews": 98,
