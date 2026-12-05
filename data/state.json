@@ -8254,6 +8254,27 @@
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-05"
     },
+    "vinted:11100895653": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "details": {
+        "description": "OOP Direbound indie edition - Sable Sorensen - Indie paperback out of print Spine intact Minor shelf wear",
+        "sellerReviews": 65,
+        "sellerStars": 4.9,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/01_01d2b_ZwfbcNH5CXFVDpAgAURzUvxP/f800/202165c7.webp?s=2fe73c09775d2c2090651f8215c8b28804d7bd15",
+          "https://images1.vinted.net/t/06_00269_dnRV4TzQ5MntcY829VjfUCAm/f800/c17a05a9.webp?s=d78504b8c021adbb29c72581045e207edf149e96"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.09,
+          "looksLike": false
+        }
+      }
+    },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-05"
