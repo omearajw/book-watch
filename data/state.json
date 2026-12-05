@@ -8163,6 +8163,27 @@
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-05"
     },
+    "vinted:11097465413": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "details": {
+        "description": "Direbound hardcover - good condition",
+        "sellerReviews": 8,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/06_0090b_K8baGRB4gAg65GJrYBsUUvsJ/f800/1d5677a6.webp?s=3cf54e39d72f6b6ae81f4a30e82eb554346780ce",
+          "https://images1.vinted.net/t/01_009b8_NuJRNTaYSxQMMBDuM5EMTD7H/f800/ee72174b.webp?s=8a23f7be116252490d2dd2a92c31e3cf69178463"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.12,
+          "looksLike": false
+        }
+      }
+    },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-05"
