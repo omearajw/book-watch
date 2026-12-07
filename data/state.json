@@ -284,6 +284,12 @@
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-07"
     },
+    "abebooks:32572532094": {
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "alertedPrice": 25.38,
+      "alertedAt": "2026-12-07"
+    },
     "amazon:B0006TL9W8": {
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-12-07"
@@ -4888,6 +4894,10 @@
       "firstSeen": "2026-12-06",
       "lastSeen": "2026-12-07"
     },
+    "ebay:860210634622": {
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07"
+    },
     "ebay:880086585377": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-07"
@@ -8565,6 +8575,10 @@
     },
     "vinted:11116323082": {
       "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-07"
+    },
+    "vinted:11119163115": {
+      "firstSeen": "2026-12-07",
       "lastSeen": "2026-12-07"
     },
     "vinted:5993303450": {
