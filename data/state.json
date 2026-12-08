@@ -9203,6 +9203,30 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-08"
     },
+    "vinted:9768642854": {
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "details": {
+        "description": "DireBound Hardback book - Perfect condition Already read it (highly recommend)!",
+        "sellerReviews": 139,
+        "sellerStars": 4.6,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/06_02391_CQmVNEMbhh36Vx4qdCLWsxYk/f800/8e1161bd.webp?s=c918f2f8b621ed31df164f34124cceb23eb99fa4",
+          "https://images1.vinted.net/t/06_012a4_voBc233wG2mn5GjG2jozNqDs/f800/e9adb5fb.webp?s=39863bbee96e65a1a96d708b8a317e0528875dc8",
+          "https://images1.vinted.net/t/02_01660_ge1gXaUQDBNqw7XCwZKDeUDr/f800/7de32420.webp?s=2fb383b7235a1bbc7d122a8538d86bf6b33db2e8",
+          "https://images1.vinted.net/t/02_006d7_JkA31eSzp2f3H6Kn6oX9SmJ7/f800/08d643a4.webp?s=ed5e9ad2fc0e5eb42dc472463d20be7c40b51fb9",
+          "https://images1.vinted.net/t/05_0230f_XrofQWjVAnoL9zkvuuTHLDgw/f800/7dc72d3d.webp?s=16296fe4b0273b2f3dce1391ccf8b389ee77f13d"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.11,
+          "looksLike": false
+        }
+      }
+    },
     "vinted:9806511133": {
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04",
