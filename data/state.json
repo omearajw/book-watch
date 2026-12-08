@@ -3406,6 +3406,10 @@
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08"
     },
+    "ebay:307325241183": {
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08"
+    },
     "ebay:318673640117": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-08"
@@ -3893,6 +3897,10 @@
     },
     "ebay:366863713880": {
       "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-08"
+    },
+    "ebay:366868968374": {
+      "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08"
     },
     "ebay:376383392656": {
@@ -9048,6 +9056,29 @@
     "vinted:11139495269": {
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08"
+    },
+    "vinted:11144208535": {
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "details": {
+        "description": "US Copy Direbound - Paperback Bought from Barnes and Noble in the states. Unread No cracked spine, dog eared pages. Needs to go this week - shelf space needed!",
+        "sellerReviews": 82,
+        "sellerStars": 4.9,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/01_003e8_mkCMqbMutbwKe12ZneidV1m6/f800/177087d2.webp?s=d8d1ee351ccbce509e839812cac697b5b7d3c90c",
+          "https://images1.vinted.net/t/06_023ca_4UHXZKz2sohUUEkFv4HKdgdk/f800/66a26988.webp?s=5d1142276f5a3c299f41340ce3b1830c0b646b4f",
+          "https://images1.vinted.net/t/06_01262_uSuc5JopPyKaGinwfMWgG8Vb/f800/aab70ac1.webp?s=2a4a95156aee80ab9768961b67cd6ae7b70a9a20",
+          "https://images1.vinted.net/t/01_01d7c_FZSYCuhQzn6oTzF11TaUJKpg/f800/845a9318.webp?s=372a233fe29f2516f826358219743b5cbca0806b"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.17,
+          "looksLike": false
+        }
+      }
     },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
