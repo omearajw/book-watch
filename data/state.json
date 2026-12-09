@@ -7331,23 +7331,23 @@
     },
     "vinted:10477623952": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-09"
     },
     "vinted:10477636389": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-09"
     },
     "vinted:10477672963": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-09"
     },
     "vinted:10477684038": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-09"
     },
     "vinted:10477749735": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-09"
     },
     "vinted:10478152633": {
       "firstSeen": "2026-11-23",
@@ -7355,31 +7355,31 @@
     },
     "vinted:10486912563": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-09"
     },
     "vinted:10486927360": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-09"
     },
     "vinted:10486954009": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-09"
     },
     "vinted:10486990247": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-09"
     },
     "vinted:10487003610": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-09"
     },
     "vinted:10487018838": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-09"
     },
     "vinted:10487037429": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-09"
     },
     "vinted:10491080047": {
       "firstSeen": "2026-11-23",
@@ -7387,7 +7387,7 @@
     },
     "vinted:10491090154": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-09"
     },
     "vinted:10492269118": {
       "firstSeen": "2026-11-23",
@@ -7414,7 +7414,7 @@
     },
     "vinted:10493929182": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-09"
     },
     "vinted:10495021433": {
       "firstSeen": "2026-11-28",
@@ -7755,7 +7755,7 @@
     },
     "vinted:10668543394": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-09"
     },
     "vinted:10668587193": {
       "firstSeen": "2026-11-23",
@@ -9241,6 +9241,10 @@
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-09"
     },
+    "vinted:11138285385": {
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09"
+    },
     "vinted:11139495269": {
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-09"
@@ -9273,6 +9277,35 @@
       "lastSeen": "2026-12-09"
     },
     "vinted:11149210482": {
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09"
+    },
+    "vinted:11153303966": {
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09"
+    },
+    "vinted:11153677382": {
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "details": {
+        "description": "Dire Bound - Sable Sorensen - 📖 Dire Bound – Sable Sorensen A gripping and captivating fantasy romance filled with danger, dark secrets, forbidden desires and unexpected twists. Perfect for readers who love immersive fantasy worlds, intense emotions and unforgettable characters. ✨ A must-read for fantasy romance lovers! #DireBound #SableSorensen #FantasyBooks #Romantasy #BookLovers",
+        "sellerReviews": 843,
+        "sellerStars": 4.9,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/01_0226e_w4VCfjXFkQDTzyg6FEYcpbqK/f800/7377be31.webp?s=801d3a2c8e5aa540f616819f84f2a37659c864e2",
+          "https://images1.vinted.net/t/04_01f28_pUFTD3VbiR2Dm3FK2Xbfx2EL/f800/cfeac7be.webp?s=25ec7a069f2e319dfc247352efa3665d1d015a79"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.12,
+          "looksLike": false
+        }
+      }
+    },
+    "vinted:11154507067": {
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-09"
     },
