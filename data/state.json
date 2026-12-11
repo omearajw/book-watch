@@ -287,7 +287,7 @@
     "abebooks:32572532094": {
       "firstSeen": "2026-12-07",
       "lastSeen": "2026-12-11",
-      "alertedPrice": 6.28,
+      "alertedPrice": 6.26,
       "alertedAt": "2026-12-11"
     },
     "abebooks:32572960286": {
@@ -9910,6 +9910,10 @@
       "alertedPrice": 525.7,
       "alertedAt": "2026-12-11"
     },
+    "vinted:11178967517": {
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11"
+    },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-11"
@@ -10209,6 +10213,10 @@
     },
     "vinted:9594770239": {
       "firstSeen": "2026-11-28",
+      "lastSeen": "2026-12-11"
+    },
+    "vinted:9628016781": {
+      "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-11"
     },
     "vinted:9634231543": {
