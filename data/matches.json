@@ -6,7 +6,7 @@
         "ebay": "ok",
         "abebooks": "ok",
         "wob": "ok",
-        "amazon": "blocked"
+        "amazon": "ok"
       },
       "listings": [
         {
@@ -1525,7 +1525,7 @@
           "price": 499.99,
           "total": 499.99,
           "postage": "free UK delivery",
-          "condition": "New · seller 100.0% (2137)",
+          "condition": "New · seller 100.0% (2140)",
           "url": "https://www.ebay.co.uk/itm/117505023866",
           "image": "https://i.ebayimg.com/images/g/ik4AAeSw6jJq67b1/s-l225.jpg",
           "strength": "other",
@@ -1650,7 +1650,7 @@
           "price": 588.02,
           "total": 588.02,
           "postage": "free UK delivery",
-          "condition": "Used · seller 98.4% (16879)",
+          "condition": "Used · seller 98.4% (17132)",
           "url": "https://www.ebay.co.uk/itm/188138085569",
           "image": "https://i.ebayimg.com/images/g/QDQAAeSw0aRqRcde/s-l225.jpg",
           "strength": "other",
@@ -5724,8 +5724,8 @@
           "site": "eBay",
           "id": "ebay:377693988897",
           "title": "ASUS DUAL GeForce RTX 5070 12GB GDDR7 OC Edition Video Card DUAL-RTX5070-O12G",
-          "price": 1009.57,
-          "total": 1009.57,
+          "price": 1006.47,
+          "total": 1006.47,
           "postage": "free UK delivery",
           "condition": "New · seller 99.9% (33265)",
           "url": "https://www.ebay.co.uk/itm/377693988897",
