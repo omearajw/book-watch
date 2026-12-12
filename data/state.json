@@ -287,8 +287,8 @@
     "abebooks:32572532094": {
       "firstSeen": "2026-12-07",
       "lastSeen": "2026-12-12",
-      "alertedPrice": 6.26,
-      "alertedAt": "2026-12-11"
+      "alertedPrice": 6.25,
+      "alertedAt": "2026-12-12"
     },
     "abebooks:32572960286": {
       "firstSeen": "2026-12-07",
@@ -4505,7 +4505,7 @@
     },
     "ebay:387490167538": {
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-12"
     },
     "ebay:387684374551": {
       "firstSeen": "2026-11-28",
