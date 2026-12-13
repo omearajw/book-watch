@@ -10334,6 +10334,10 @@
       "firstSeen": "2026-12-12",
       "lastSeen": "2026-12-13"
     },
+    "vinted:11189896975": {
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13"
+    },
     "vinted:11193849682": {
       "firstSeen": "2026-12-13",
       "lastSeen": "2026-12-13"
@@ -10813,6 +10817,29 @@
         "direbound-fairyloot": {
           "refs": "9e4dbe8d02201d65",
           "score": 0.11,
+          "looksLike": false
+        }
+      }
+    },
+    "vinted:9783364398": {
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
+      "details": {
+        "description": "Out of print INDIE direbound - Out of print, paperback, great condition",
+        "sellerReviews": 28,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/05_0042f_XeiHxzok98jp65Pf5pYxFtRo/f800/563dec88.webp?s=74a5222f15fa0ce612aaa8da059071b2eb1bc4aa",
+          "https://images1.vinted.net/t/06_01587_QWRuDAXimW17YGEci59ayaow/f800/11c3db78.webp?s=948a16ce1dc79dba3eeb62cb47bd82cabd685cdc",
+          "https://images1.vinted.net/t/02_00a15_VnKaHSCV2cw4KK8CSwsqBzpk/f800/67cc5457.webp?s=e44eb6833b2142dffa8662cedbd817fe29f0da0b",
+          "https://images1.vinted.net/t/03_01071_v1vuU7FPzSfniF3k2UvgsfYj/f800/aecf65ca.webp?s=2c793f6a34118d17a66305d4539cb22e2183c46c"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.09,
           "looksLike": false
         }
       }
