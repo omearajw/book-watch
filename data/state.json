@@ -10165,6 +10165,10 @@
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-13"
     },
+    "vinted:11153019496": {
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13"
+    },
     "vinted:11153303966": {
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-10"
@@ -10305,6 +10309,44 @@
     "vinted:11199631127": {
       "firstSeen": "2026-12-13",
       "lastSeen": "2026-12-13"
+    },
+    "vinted:11201300359": {
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13"
+    },
+    "vinted:11202449278": {
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13"
+    },
+    "vinted:11203057884": {
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13"
+    },
+    "vinted:11203851425": {
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
+      "details": {
+        "description": "Direbound by Sable Sorenson - Never read Signed copy Reserve dust jacket art",
+        "sellerReviews": 443,
+        "sellerStars": 4.9,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/04_01220_6A6k6HjQ1wdLaCu61UiGSnRv/f800/a55fed04.webp?s=14d34c3958afd6c160b8b3eca84aa6742eb3dd4b",
+          "https://images1.vinted.net/t/06_0187e_XTJmf9DzZ1SoXWMFZ8r1t3bJ/f800/45a89b5e.webp?s=ef8b36dc56dbeffba51a4b1ede0651277ded7da6",
+          "https://images1.vinted.net/t/03_00275_jTzYkjUMfgmRkjmADZUww6vr/f800/aa429bc7.webp?s=77e38d86bb2874605f144a8a9d14edfd67b7a0f4",
+          "https://images1.vinted.net/t/02_02654_UCbrfLdimEHBWZsvaUjEQUJz/f800/f583620f.webp?s=16f2c3b23e250331041376ee46cf856f56105095",
+          "https://images1.vinted.net/t/04_012ab_P3XgRgBbh9YuCRBrt94WiHNp/f800/c01b2fc8.webp?s=cbec9b131755d15d3c2c7ce389ae3e729bfc181e"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.14,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 9.1,
+      "alertedAt": "2026-12-13"
     },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
