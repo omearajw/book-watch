@@ -10695,6 +10695,30 @@
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-14"
     },
+    "vinted:11218056238": {
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "details": {
+        "description": "Direbound- signed copy - Hand signed by author Hardback Like new",
+        "sellerReviews": 101,
+        "sellerStars": 4.3,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/04_016bd_t8pYAjfvcMqKfJXjfvSMBnnG/f800/c3de8664.webp?s=2fca608f3e29ae72990f9c92944bb6a24fa117dd",
+          "https://images1.vinted.net/t/04_00b15_Z14jcZURr6oJ4UCq7rdnj19V/f800/df89a7ec.webp?s=959806ddfc7f6f867edce9bf11f190447906d2ab",
+          "https://images1.vinted.net/t/06_019fd_4uru5SZMQ79tHMNm7dVons4d/f800/0d37517f.webp?s=c368ea583018996d71a9c45c414c6a0c01702fd2"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.11,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 12.25,
+      "alertedAt": "2026-12-14"
+    },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-14"
