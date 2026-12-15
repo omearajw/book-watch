@@ -444,7 +444,11 @@
     },
     "amazon:B004VV4QLI": {
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-15"
+    },
+    "amazon:B004WIHBV2": {
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15"
     },
     "amazon:B005G3WNKG": {
       "firstSeen": "2026-12-13",
@@ -793,6 +797,10 @@
     "amazon:B0FN6WPS71": {
       "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-11"
+    },
+    "amazon:B0FPWZ74LY": {
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15"
     },
     "amazon:B0FXYNBSNN": {
       "firstSeen": "2026-12-14",
