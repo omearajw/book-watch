@@ -2542,7 +2542,7 @@
     },
     "ebay:198853961091": {
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-09"
+      "lastSeen": "2026-12-15"
     },
     "ebay:198854165894": {
       "firstSeen": "2026-12-08",
@@ -3313,6 +3313,10 @@
       "lastSeen": "2026-12-15"
     },
     "ebay:257899323541": {
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15"
+    },
+    "ebay:257899376291": {
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15"
     },
@@ -10963,6 +10967,29 @@
     "vinted:11226039158": {
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15"
+    },
+    "vinted:11230271420": {
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "details": {
+        "description": "Direbound - Never read, brand new, smoke free, pet free",
+        "sellerReviews": 13,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/01_004ae_SYEru7JuuesVgFyTUMkymDMR/f800/e1d754ac.webp?s=cd4b1ec4fe884a5f54052ae8ceabe2885b60f4b0",
+          "https://images1.vinted.net/t/01_01762_3EdRzaY7q3ezH1qhU4SpuGuE/f800/39793791.webp?s=6bd84a87e547d6041d55d4dac27765733d3727e4",
+          "https://images1.vinted.net/t/05_00df9_9ZqrbxfHCeNkkjfvvbfkoiWL/f800/c3a3af8e.webp?s=823b1c0d0a3479ccb8fee312d4949fcaef3834e5",
+          "https://images1.vinted.net/t/04_01746_dUK8b9vSrdhSapmpVVmPU1W1/f800/7c35e586.webp?s=e06e196c59edf6b9cd9f3c2dfae268234f935786"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.39,
+          "looksLike": false
+        }
+      }
     },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
