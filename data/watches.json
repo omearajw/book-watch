@@ -379,18 +379,21 @@
         "dead",
         "burnt"
       ],
-      "maxPrice": 640,
+      "maxPrice": 600,
       "typicalPrice": 670,
       "typicalSetOn": "2026-11-28",
       "alertOn": "any",
       "wholeWords": true,
       "ebayCategory": "27386",
       "sites": [
-        "ebay",
         "vinted",
+        "ebay",
         "overclockers"
       ],
-      "paused": false
+      "paused": false,
+      "showUpTo": null,
+      "photos": [],
+      "notThis": []
     }
   ]
 }
