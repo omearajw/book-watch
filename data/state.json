@@ -1519,7 +1519,9 @@
     },
     "ebay:128251165608": {
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-16",
+      "alertedPrice": 286.26,
+      "alertedAt": "2026-12-16"
     },
     "ebay:128252619591": {
       "firstSeen": "2026-12-15",
@@ -5021,6 +5023,10 @@
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16"
     },
+    "ebay:366886629082": {
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16"
+    },
     "ebay:376383392656": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
@@ -5580,6 +5586,10 @@
     "ebay:407383736784": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-28"
+    },
+    "ebay:407385754087": {
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16"
     },
     "ebay:407387851852": {
       "firstSeen": "2026-12-13",
@@ -9881,8 +9891,8 @@
           "looksLike": false
         }
       },
-      "alertedPrice": 30.1,
-      "alertedAt": "2026-11-24"
+      "alertedPrice": 26.95,
+      "alertedAt": "2026-12-16"
     },
     "vinted:10877040805": {
       "firstSeen": "2026-11-28",
@@ -11885,7 +11895,7 @@
     },
     "vinted:9806511133": {
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-16",
       "details": {
         "description": "Direbound badges - From publisher at YALC",
         "sellerReviews": 275,
