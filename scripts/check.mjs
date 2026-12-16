@@ -6,6 +6,7 @@ import { classify } from '../src/match.mjs';
 import { pushReady, sendPush, emailReady, sendEmail } from '../src/notify.mjs';
 import { embed, scorePhotos } from '../src/photo.mjs';
 import { config } from '../docs/config.js';
+import { notifyReason, suggestedOffer } from '../docs/deals.js';
 
 const DRY = process.argv.includes('--dry-run');
 // Item-page reads are the most likely thing to get us rate limited by Vinted, so cap them
@@ -20,7 +21,7 @@ const readJson = async (path, fallback) => { try { return JSON.parse(await readF
 const writeJson = (path, value) => writeFile(path, JSON.stringify(value, null, 2) + '\n');
 const hash = s => createHash('sha256').update(s).digest('hex').slice(0, 16);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-const gbp = n => (n == null ? '£?' : `£${n.toFixed(2)}`);
+const gbp = n => (n == null ? '£?' : `£${n.toFixed(2).replace(/\.00$/, '')}`);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
 const { watches = [] } = await readJson('data/watches.json', {});
@@ -155,7 +156,9 @@ for (const watch of watches) {
     const cheaperThanLastAlert = seen.alertedPrice == null || listing.total < seen.alertedPrice - 0.005;
     // An auction's early bid isn't its price, so it only alerts in its last day.
     const auctionTooEarly = listing.auction && (!listing.endsAt || new Date(listing.endsAt) - Date.now() > AUCTION_ALERT_HOURS * 3600000);
-    if (cls.alertable && !listing.reserved && !auctionTooEarly && cheaperThanLastAlert) alerts.push({ watch, listing, cls, seen });
+    // A watch with a usual price notifies by the deal rules the website shows (docs/deals.js).
+    const kind = watch.typicalPrice ? (cls.relevant ? notifyReason(listing, watch) : null) : (cls.alertable ? 'match' : null);
+    if (kind && !listing.reserved && !auctionTooEarly && cheaperThanLastAlert) alerts.push({ watch, listing, cls, seen, kind });
     if (cls.relevant) {
       relevant.push({
         site: listing.site,
@@ -191,9 +194,11 @@ for (const watch of watches) {
   console.log(`${watch.id}: ${found.size} found, ${relevant.length} relevant, ${relevant.filter(r => r.alertable).length} under price, ${relevant.filter(r => r.photoScore != null).length} photo-scored (${relevant.filter(r => r.looksLike).length} look like), ${Object.entries(siteStatus).map(([k, v]) => `${k}=${v}`).join(' ')}`);
 }
 
-function describe({ watch, listing, cls }) {
+function describe({ watch, listing, cls, kind }) {
+  const offer = suggestedOffer(listing, watch);
   const reasons = [
-    watch.typicalPrice ? `${gbp(watch.typicalPrice - listing.total)} under usual`
+    kind === 'offer' ? `accepts offers: try ${gbp(offer.offer)}${offer.total !== offer.offer ? ` (${gbp(offer.total)} with postage)` : ''}`
+      : watch.typicalPrice ? `${gbp(Math.abs(Math.round(watch.typicalPrice - listing.total)))} ${listing.total > watch.typicalPrice ? 'over' : 'under'} usual${offer ? `, or offer ${gbp(offer.offer)}` : ''}`
       : cls.strength === 'strong' ? `mentions "${cls.matchedTerm}"`
       : cls.strength === 'possible' ? `might be: "${cls.matchedTerm}"`
       : `under ${gbp(watch.maxPrice)}`,
@@ -232,7 +237,7 @@ if (!DRY && alerts.length) {
         : group.map(a => {
             const { why, postage } = describe(a);
             return {
-              title: `${a.watch.typicalPrice ? 'Great deal' : a.cls.strength === 'strong' ? 'Match' : a.cls.strength === 'possible' ? 'Possible match' : 'Under your price'}: ${gbp(a.listing.total)}${postage} on ${a.listing.site}`,
+              title: `${a.kind === 'great' ? 'Great deal' : a.kind === 'good' ? 'Good deal' : a.kind === 'offer' ? 'Make an offer' : a.cls.strength === 'strong' ? 'Match' : a.cls.strength === 'possible' ? 'Possible match' : 'Under your price'}: ${gbp(a.listing.total)}${postage} on ${a.listing.site}`,
               body: `${a.listing.title} (${why})`,
               url: a.listing.url,
             };

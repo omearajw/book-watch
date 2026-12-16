@@ -36,16 +36,25 @@ async function api(path) {
 }
 
 const PARTS_ONLY = '7000';
+const PAGES = 3;
 const gbp = amount => (amount?.currency === 'GBP' && amount.value != null ? Number(amount.value) : null);
 
 export async function search(query, watch = {}) {
   // Without buyingOptions eBay returns fixed-price listings only and silently drops auctions.
   const filter = encodeURIComponent('deliveryCountry:GB,buyingOptions:{FIXED_PRICE|AUCTION}');
   const category = watch.ebayCategory ? `&category_ids=${encodeURIComponent(watch.ebayCategory)}` : '';
-  const res = await api(`/buy/browse/v1/item_summary/search?q=${encodeURIComponent(query)}&limit=200&filter=${filter}${category}`);
-  const body = await res.json().catch(() => ({}));
+  // A search returns 200 at most; a popular model's siblings (5070 Ti beside 5070) can fill that
+  // and push matching listings onto later pages.
+  const items = [];
+  let res;
+  for (let offset = 0; offset < PAGES * 200; offset += 200) {
+    res = await api(`/buy/browse/v1/item_summary/search?q=${encodeURIComponent(query)}&limit=200&offset=${offset}&filter=${filter}${category}`);
+    const body = await res.json().catch(() => ({}));
+    items.push(...(body.itemSummaries ?? []));
+    if (!res.ok || !body.next) break;
+  }
   const listings = [];
-  for (const item of body.itemSummaries ?? []) {
+  for (const item of items) {
     // "For parts or not working" is often only in the condition, not the title.
     if (item.conditionId === PARTS_ONLY) continue;
     const auction = !item.buyingOptions?.includes('FIXED_PRICE');

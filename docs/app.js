@@ -1,4 +1,5 @@
 import { config } from './config.js';
+import { hoursLeft, dealCeiling, underCeiling, deal, suggestedOffer } from './deals.js';
 
 const { owner, repo, branch } = config;
 const API = `https://api.github.com/repos/${owner}/${repo}`;
@@ -155,20 +156,9 @@ async function loadStatus() {
 const wrongCoverPath = (watchId, listingId) => `data/photos/not/${watchId}-${listingId.replace(/[^a-z0-9]+/gi, '-')}.jpg`;
 const looksLike = (l, w) => l.looksLike && !(w.notThis ?? []).includes(l.id);
 
-const AUCTION_FINAL_HOURS = 24;
-const hoursLeft = l => (l.endsAt ? (new Date(l.endsAt) - Date.now()) / 3600000 : Infinity);
-
-// A watch with a usual price rates each listing against it: at or under the watch's price is a
-// great deal (and alerts), under the "show up to" price is a good one. An auction is only rated
-// in its last day: before that its bid isn't a price anyone will pay, so a rating would mislead.
-const dealCeiling = w => w.showUpTo || w.typicalPrice;
-const underCeiling = (l, w) => w.typicalPrice && l.total != null && l.total <= dealCeiling(w);
-function deal(l, w) {
-  if (!underCeiling(l, w) || (l.auction && hoursLeft(l) > AUCTION_FINAL_HOURS)) return null;
-  const saving = w.typicalPrice - l.total;
-  return { tier: l.total <= w.maxPrice ? 'great' : 'good', saving, percent: Math.round((saving / w.typicalPrice) * 100) };
-}
-const savingText = d => (d.saving < 0.5 ? 'about the usual price' : `${gbp(Math.round(d.saving))} under usual${d.percent >= 1 ? ` (${d.percent}%)` : ''}`);
+const savingText = d => (Math.abs(d.saving) < 0.5 ? 'about the usual price'
+  : d.saving < 0 ? `${gbp(Math.round(-d.saving))} over usual`
+  : `${gbp(Math.round(d.saving))} under usual${d.percent >= 1 ? ` (${d.percent}%)` : ''}`);
 function endsIn(l) {
   const h = hoursLeft(l);
   if (!Number.isFinite(h)) return 'auction';
@@ -191,19 +181,6 @@ function bestDeal(l, w, d) {
       <p class="meta">${meta}</p>
     </div>
   </a>`;
-}
-
-// eBay offers are on the item price, so postage comes off. Aim for the watch's great-deal price,
-// but no lower than 80% of the asking price: sellers mostly decline lower offers, and many set an
-// automatic decline below about that. No suggestion when even that wouldn't be a deal.
-const OFFER_FLOOR = 0.8;
-function suggestedOffer(l, w) {
-  if (!l.acceptsOffers || !w.typicalPrice || l.price == null || l.total <= w.maxPrice) return null;
-  const postage = l.total - l.price;
-  const target = Math.max(w.maxPrice, l.total * OFFER_FLOOR);
-  if (target > w.typicalPrice) return null;
-  const offer = Math.floor((target - postage) / 5) * 5;
-  return offer > 0 && offer < l.price ? { offer, total: offer + postage } : null;
 }
 
 const postageText = l => (l.postage === 'not included' ? '+ postage' : l.postage === 'free UK delivery' || /free/i.test(l.postage ?? '') ? 'free postage' : l.total !== l.price ? 'incl. postage' : '');
@@ -237,6 +214,8 @@ function watchCard(w) {
   const deals = w.typicalPrice ? [
     ...all.filter(l => deal(l, w)).sort((a, b) => a.total - b.total),
     ...all.filter(l => underCeiling(l, w) && !deal(l, w)).sort((a, b) => hoursLeft(a) - hoursLeft(b)),
+    // Over the ceiling but within reach with an offer.
+    ...all.filter(l => !underCeiling(l, w) && suggestedOffer(l, w)).sort((a, b) => a.total - b.total),
   ] : null;
   const best = deals?.find(l => deal(l, w) && !l.reserved) ?? null;
   const alerts = deals ? deals.filter(l => l !== best) : all.filter(l => l.alertable || (looksLike(l, w) && l.underPrice));
@@ -254,7 +233,7 @@ function watchCard(w) {
 
   const emptyText = tab !== 'alerts' ? 'No listings found yet.'
     : !all.length ? 'No results yet. The first check runs within 15 minutes of adding a watch.'
-    : deals ? (best ? `No other deals under ${gbp(dealCeiling(w))} right now.` : `No deals under ${gbp(dealCeiling(w))} right now. You'll get a notification when one comes in under ${gbp(w.maxPrice)}.`)
+    : deals ? (best ? `No other deals under ${gbp(dealCeiling(w))} right now.` : `No deals under ${gbp(dealCeiling(w))} right now. You'll get a notification when one comes in under ${gbp(w.notifyGood ? dealCeiling(w) : w.maxPrice)}.`)
     : `Nothing matching under ${gbp(w.maxPrice)} right now. You'll get a notification when something appears.`;
   const alertsTab = deals ? `${best ? 'More deals' : 'Deals'} (${alerts.length})` : `Under ${gbp(w.maxPrice)} (${alerts.length})`;
   const usual = w.typicalPrice
@@ -268,7 +247,7 @@ function watchCard(w) {
         <button class="link-btn" data-edit>Edit</button>
       </div>
       <div class="price-row">
-        <span class="label">Tell me under</span>
+        <span class="label">${w.typicalPrice ? 'Great deal under' : 'Tell me under'}</span>
         <span class="stepper">
           <button data-step="-1" aria-label="£1 less">−</button>
           <span class="amount" aria-live="polite">${esc(gbp(price))}</span>
@@ -434,6 +413,7 @@ function openEditor(watch) {
   form.typicalPrice.value = w.typicalPrice ?? '';
   form.showUpTo.value = w.showUpTo ?? '';
   form.wholeWords.checked = Boolean(w.wholeWords);
+  form.notifyGood.checked = Boolean(w.notifyGood);
   form.alertOn.value = w.alertOn ?? 'possible';
   form.mustInclude.value = (w.mustInclude ?? []).join(', ');
   form.strong.value = (w.strong ?? []).join(', ');
@@ -487,6 +467,7 @@ function readEditor() {
     typicalPrice: Number(f.typicalPrice.value) || null,
     showUpTo: Number(f.showUpTo.value) || null,
     wholeWords: f.wholeWords.checked,
+    notifyGood: f.notifyGood.checked,
     alertOn: f.alertOn.value,
     mustInclude: list(f.mustInclude.value).length ? list(f.mustInclude.value) : [query],
     strong: list(f.strong.value),
