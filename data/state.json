@@ -4494,6 +4494,10 @@
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-16"
     },
+    "ebay:336944646802": {
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16"
+    },
     "ebay:355138824458": {
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-12-12"
@@ -11009,6 +11013,10 @@
         }
       }
     },
+    "vinted:11213763932": {
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16"
+    },
     "vinted:11215647065": {
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-16"
@@ -11100,6 +11108,10 @@
       }
     },
     "vinted:11230983495": {
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16"
+    },
+    "vinted:11234320751": {
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16"
     },
@@ -11613,7 +11625,7 @@
     },
     "vinted:9964090703": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "details": {
         "description": "Direbound by Sable Sorensen Hardback - Never been read pretty much brand new Smoke free home",
         "sellerReviews": 141,
