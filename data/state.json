@@ -356,7 +356,7 @@
     },
     "amazon:B001DC7LNI": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-12"
+      "lastSeen": "2026-12-16"
     },
     "amazon:B001JYKVJQ": {
       "firstSeen": "2026-11-23",
@@ -376,7 +376,7 @@
     },
     "amazon:B002A6CMGW": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-29"
+      "lastSeen": "2026-12-16"
     },
     "amazon:B002A88QOM": {
       "firstSeen": "2026-11-27",
@@ -504,7 +504,7 @@
     },
     "amazon:B00BCGZWCC": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-12"
+      "lastSeen": "2026-12-16"
     },
     "amazon:B00CMT426K": {
       "firstSeen": "2026-12-11",
@@ -572,7 +572,7 @@
     },
     "amazon:B071D7X26F": {
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-15"
+      "lastSeen": "2026-12-16"
     },
     "amazon:B07DJXXTVB": {
       "firstSeen": "2026-11-23",
@@ -640,7 +640,7 @@
     },
     "amazon:B07SC4CKZK": {
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-13"
+      "lastSeen": "2026-12-16"
     },
     "amazon:B07WN5R7TT": {
       "firstSeen": "2026-11-23",
@@ -5838,6 +5838,10 @@
     },
     "ebay:801046162709": {
       "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-16"
+    },
+    "ebay:801047037585": {
+      "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16"
     },
     "ebay:820074030532": {
