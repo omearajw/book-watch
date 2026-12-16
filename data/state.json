@@ -11383,6 +11383,30 @@
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16"
     },
+    "vinted:11236261982": {
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "details": {
+        "description": "DireBound by Sable Sorensen - CAN POST SAME DAY some folds in cover but otherwise very good condition",
+        "sellerReviews": 134,
+        "sellerStars": 4.9,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/06_023f0_B2oLBkAKRMjGrebAfK7SkFLP/f800/a7e109dd.webp?s=9665362dc3b835b59eaf753e03a0cc9423340074",
+          "https://images1.vinted.net/t/04_01eba_BgjbuTe7R3jVw8aGjLSNYVp1/f800/77aa4406.webp?s=db594756a3f6872edb7dcf8a6743e43b8fe97a90",
+          "https://images1.vinted.net/t/06_014cd_SB9awvQztrUKN4oTED6as2mH/f800/dca8ee20.webp?s=834976ccc31baa737473ab6d2805524a45c90fb1",
+          "https://images1.vinted.net/t/03_00d9d_opQTRSL7W3yw63kpqcKKvudr/f800/317ce5c1.webp?s=26ddeae0e97a320b6fc05fd9ded16dcbed544a59",
+          "https://images1.vinted.net/t/06_0074f_tY9Qsfyigdcb7xeBKXNApAM3/f800/6a2cf514.webp?s=0a8efb937ca08f6998a598cb0dd5241ccd3e33c4"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.35,
+          "looksLike": false
+        }
+      }
+    },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
