@@ -3018,6 +3018,12 @@
       "alertedPrice": 663.36,
       "alertedAt": "2026-12-17"
     },
+    "ebay:206774917058": {
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "alertedPrice": 380,
+      "alertedAt": "2026-12-17"
+    },
     "ebay:224885563668": {
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-12-17"
@@ -5130,6 +5136,10 @@
       "alertedAt": "2026-12-16"
     },
     "ebay:366887982697": {
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17"
+    },
+    "ebay:366887985215": {
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17"
     },
