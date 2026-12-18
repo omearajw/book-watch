@@ -1424,6 +1424,10 @@
       "alertedPrice": 411.99,
       "alertedAt": "2026-12-16"
     },
+    "ebay:117573841335": {
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18"
+    },
     "ebay:126891573257": {
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-18"
@@ -2944,6 +2948,10 @@
     },
     "ebay:206491511751": {
       "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-18"
+    },
+    "ebay:206548641515": {
+      "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18"
     },
     "ebay:206607766696": {
@@ -8372,7 +8380,9 @@
     },
     "ebay:960320318637": {
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-18"
+      "lastSeen": "2026-12-18",
+      "alertedPrice": 316.4,
+      "alertedAt": "2026-12-18"
     },
     "overclockers:BG-1BB-EK": {
       "firstSeen": "2026-11-28",
