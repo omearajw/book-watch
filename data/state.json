@@ -6596,6 +6596,10 @@
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16"
     },
+    "ebay:801060286751": {
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
     "ebay:820074030532": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-19"
@@ -12067,6 +12071,10 @@
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17"
     },
+    "vinted:11254402250": {
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
     "vinted:11255877416": {
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18"
@@ -12380,6 +12388,32 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
     },
+    "vinted:9674753508": {
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "details": {
+        "description": "Direbound signed - New book never used",
+        "sellerReviews": 32,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/03_01a90_Bah3CDZsszE93cp7Kf6QTb96/f800/af865fc5.webp?s=b6174e52fb2658968049e925b839764986048b57",
+          "https://images1.vinted.net/t/05_01093_yL1WjqoqnqjpuMavPFUf85B4/f800/86638822.webp?s=4cea93b8f05c33852a30ec60d30a44cc53bf9f95",
+          "https://images1.vinted.net/t/06_00e9d_fLUxZJMBmfWifi9vCH76nfjM/f800/b9981fa8.webp?s=e49ffca2d7f5dedcc70aefccfb49c90980f162f0",
+          "https://images1.vinted.net/t/04_00e2a_sNsSa9RdwncCLNzWcaypJbAg/f800/223ed0ec.webp?s=b4771a2ccd39beeb5c13eb932874061034e0a45f",
+          "https://images1.vinted.net/t/05_01968_8DZhsNEDdhDQAQWm8Dpd3crr/f800/171a7076.webp?s=eec65e2b581a471fba13997cf6651d0ca99beedb"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.53,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 21.7,
+      "alertedAt": "2026-12-19"
+    },
     "vinted:9674837888": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
@@ -12509,7 +12543,7 @@
     },
     "vinted:9806511133": {
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-19",
       "details": {
         "description": "Direbound badges - From publisher at YALC",
         "sellerReviews": 275,
