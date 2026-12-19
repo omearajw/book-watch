@@ -8480,6 +8480,12 @@
       "alertedPrice": 316.4,
       "alertedAt": "2026-12-18"
     },
+    "ebay:960329545417": {
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "alertedPrice": 312.7,
+      "alertedAt": "2026-12-19"
+    },
     "overclockers:BG-1BB-EK": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-19"
