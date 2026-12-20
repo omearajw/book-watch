@@ -9202,7 +9202,7 @@
     },
     "vinted:10045882489": {
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-19"
+      "lastSeen": "2026-12-20"
     },
     "vinted:10047271601": {
       "firstSeen": "2026-11-28",
@@ -12491,6 +12491,29 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
     },
+    "vinted:9493658156": {
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "details": {
+        "description": "Direbound by Sable Sorenson - New Unread Purple Hardcover version of Direbound by Sable Sorenson",
+        "sellerReviews": 17,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/06_0108a_GJsP78nSWsr3VyeNqYFqkJ4v/f800/f41630af.webp?s=783bee91736f4555c5b64d58096a2930ce38844d",
+          "https://images1.vinted.net/t/06_023da_SNU9K3bZWoFBetjqvBnTQ2Cb/f800/91590c47.webp?s=34eaed9668c166da38b983bb5f430c4fd09b2b89",
+          "https://images1.vinted.net/t/01_025f7_jazXK7NKyLBmuRzMUB34XWpZ/f800/94ad74e6.webp?s=8cfe1e23338949944bdaa725c9d9e63e13211e58",
+          "https://images1.vinted.net/t/06_00d1d_CzGpoSpCcMRnFtLfLxvakcjJ/f800/d53d4c09.webp?s=54ce62a8100698abc81db777868ac65500e33647"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.24,
+          "looksLike": false
+        }
+      }
+    },
     "vinted:9518268487": {
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30"
@@ -12542,7 +12565,7 @@
     },
     "vinted:9674753508": {
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
       "details": {
         "description": "Direbound signed - New book never used",
         "sellerReviews": 32,
@@ -12713,6 +12736,10 @@
         }
       }
     },
+    "vinted:9807022576": {
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20"
+    },
     "vinted:9836987880": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
@@ -12728,6 +12755,10 @@
     "vinted:9876462389": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
+    },
+    "vinted:9912206297": {
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20"
     },
     "vinted:9932681348": {
       "firstSeen": "2026-11-28",
@@ -12759,7 +12790,7 @@
     },
     "vinted:9962338200": {
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-20"
     },
     "vinted:9962364371": {
       "firstSeen": "2026-12-06",
