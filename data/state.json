@@ -488,7 +488,7 @@
     },
     "amazon:B003VVVQA8": {
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-20"
+      "lastSeen": "2026-12-21"
     },
     "amazon:B004HXF5ZG": {
       "firstSeen": "2026-11-23",
@@ -676,7 +676,7 @@
     },
     "amazon:B07N9J53RB": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-20"
+      "lastSeen": "2026-12-21"
     },
     "amazon:B07N9J5S8K": {
       "firstSeen": "2026-12-19",
@@ -3944,6 +3944,10 @@
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-21"
     },
+    "ebay:257908348971": {
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
     "ebay:265456121268": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-21"
@@ -6545,6 +6549,10 @@
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-21"
     },
+    "ebay:407447744464": {
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
     "ebay:800031161839": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-21"
@@ -8826,6 +8834,10 @@
     },
     "ebay:960333623875": {
       "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-21"
+    },
+    "ebay:960336248993": {
+      "firstSeen": "2026-12-21",
       "lastSeen": "2026-12-21"
     },
     "overclockers:BG-1BB-EK": {
