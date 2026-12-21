@@ -454,6 +454,10 @@
       "firstSeen": "2026-11-27",
       "lastSeen": "2026-11-27"
     },
+    "amazon:B003DOHXTG": {
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21"
+    },
     "amazon:B003DOHYN6": {
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-12-21"
@@ -12517,6 +12521,30 @@
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-21"
     },
+    "vinted:11288963624": {
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": {
+        "description": "Direbound special edition - Slight ware on one corner of the book a little bent but otherwise great condition",
+        "sellerReviews": 152,
+        "sellerStars": 4.5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/02_025a5_Q5bjv1oHTgVbi6gTagn5g21e/f800/af46eeca.webp?s=13a8b0ee4d70fc1ce0f018e27285f8ea8cd12bfd",
+          "https://images1.vinted.net/t/06_00d7e_VjpCAp82BxG5aZCtPhq1pco1/f800/2657a09f.webp?s=b06fdda509e14b11652a680958b5e4436ea60486",
+          "https://images1.vinted.net/t/06_0035d_MnRNJnYEUyLADXb7eAubuUNV/f800/04abb414.webp?s=fa9a2b515044c3a14ecb59eea5f06174b586b7f2"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.13,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 16.45,
+      "alertedAt": "2026-12-21"
+    },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
@@ -12800,6 +12828,30 @@
         }
       }
     },
+    "vinted:9493670401": {
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": {
+        "description": "Direbound - Never read as good as new",
+        "sellerReviews": 1056,
+        "sellerStars": 4.9,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/04_00863_HvcZJotTwJvwxpojtbeE66Pr/f800/3cc460be.webp?s=231f471d890c0669a92819ea93b92f856d1cd050",
+          "https://images1.vinted.net/t/03_02342_f8K16TkNBGx74XTg1ow8DRDj/f800/3e327337.webp?s=4cefd827cbf58f5c433558b835595d7bd906c30d",
+          "https://images1.vinted.net/t/06_00d35_a5rQdaJc4jSdQo8hUHgfRvKr/f800/bcf6a703.webp?s=90c8c44e5018f1cee2356d5f32029c4315e9b6d4",
+          "https://images1.vinted.net/t/03_0136e_p6tusEYvj3QSuHaByK45Nmvo/f800/311e1dc0.webp?s=ccf8fd02828313d1a66a8793a218ae25bca2417f",
+          "https://images1.vinted.net/t/02_007b1_3FnRJTSDCyiaeoXbTBJ8URLQ/f800/36ba4838.webp?s=11ce2cb7070ad1963e33ae82ec69cda61463f1e7"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.15,
+          "looksLike": false
+        }
+      }
+    },
     "vinted:9518268487": {
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30"
@@ -12878,6 +12930,28 @@
     "vinted:9674837888": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
+    },
+    "vinted:9676615349": {
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": {
+        "description": "Direbound by Sable Sorensen - Hardback version of Direbound, as good as new.",
+        "sellerReviews": 9,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/02_00493_qc6yNwDAP1fwPGFhLaL6utm4/f800/8addf093.webp?s=39e113f5a6ac2e53e1fc8a6952218aae708ec275",
+          "https://images1.vinted.net/t/02_0124a_A6U16cS7yzzBBsF5YaYMKd1L/f800/56d926f7.webp?s=15b5464929bbb9ddd385b3498c492299e76a616e",
+          "https://images1.vinted.net/t/06_0166e_8MuxB4qVGhkUQamt5BgD9zwN/f800/0e32f36f.webp?s=6325c01adacb8868ce41f41f6249b201a79bdab8"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.15,
+          "looksLike": false
+        }
+      }
     },
     "vinted:9702314703": {
       "firstSeen": "2026-12-04",
@@ -13025,6 +13099,30 @@
     "vinted:9807022576": {
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-21"
+    },
+    "vinted:9822902490": {
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "details": {
+        "description": "A5 Dire Bound Anassa and Cratos Hand Painted Watercolour Wolves. - Print is hand painted with watercolours 300gsm watercolour grade paper. Just one available. A5 size. Thank you for considering my hand painted artwork x Fairyloot | Direbound | Bookish",
+        "sellerReviews": 198,
+        "sellerStars": 4.8,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/06_00d52_euLfxtcoYzRtdemq6ajw1Hpe/f800/23873c7f.webp?s=b7015aa0ba1276c116dabd78b9f5a4bc47dca618",
+          "https://images1.vinted.net/t/05_01ffd_Te9P74H3BxZ1YWa7GM6y6g5i/f800/4a38d9e3.webp?s=b1e10bd4208d5ce7a020cde83cc666f1027d6d0e",
+          "https://images1.vinted.net/t/06_0039e_e3q98DYSgowRRbxpN3cgZVRE/f800/f5a755f0.webp?s=39be143aaca758da7584672faf80c818964f8daf"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.52,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 19.6,
+      "alertedAt": "2026-12-21"
     },
     "vinted:9836987880": {
       "firstSeen": "2026-11-28",
