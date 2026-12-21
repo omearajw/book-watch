@@ -198,6 +198,7 @@
       "possible": [],
       "exclude": [
         "9070 gre",
+        "gre",
         "faulty",
         "broken",
         "spares",
