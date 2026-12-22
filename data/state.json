@@ -2722,7 +2722,7 @@
     },
     "ebay:187571113928": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-18"
+      "lastSeen": "2026-12-22"
     },
     "ebay:187734234087": {
       "firstSeen": "2026-11-28",
@@ -13277,6 +13277,30 @@
     "vinted:9876462389": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
+    },
+    "vinted:9903645409": {
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "details": {
+        "description": "🇦🇺 Dire Bound by Sable Sorenson Indie OOP - Out of print indie copy Little creasing to top of spine, see photos for condition",
+        "sellerReviews": 97,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/01_02545_52F4wcVjQmWESCvGn88hLEL1/f800/a93d529b.webp?s=10863b35ec2f8280b32060d70ce3c90fa25fca32",
+          "https://images1.vinted.net/t/05_00e58_rbEofvsaWedYhMxFXqCtowGm/f800/9a53ee15.webp?s=5567161a14aeba8620239e14d7a8bfff4efe08cf",
+          "https://images1.vinted.net/t/02_00b2c_itNYUHuE5rDLoe3MVp4fp5B6/f800/53e5ab5c.webp?s=bd5e18d049b9bf138af27581d16825f145ebb071",
+          "https://images1.vinted.net/t/05_00551_Hgt3SbDquh2azc26pgNANM57/f800/859ed5fc.webp?s=9769a03e8219574b1e85021faa404fdee3c33174",
+          "https://images1.vinted.net/t/02_00ccd_QgGFGMSg9A13V6qRHj8rWUU5/f800/b123d392.webp?s=c00d02b47a30e398c907c8e311ee3cb96c827d1b"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.13,
+          "looksLike": false
+        }
+      }
     },
     "vinted:9912206297": {
       "firstSeen": "2026-12-20",
