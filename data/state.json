@@ -6988,6 +6988,10 @@
       "firstSeen": "2026-12-22",
       "lastSeen": "2026-12-22"
     },
+    "ebay:801071191770": {
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
     "ebay:820074030532": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-22"
@@ -8999,6 +9003,32 @@
     "overclockers:BG-1BB-EK": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-22"
+    },
+    "overclockers:BG-GRA-ACR-04816": {
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "alertedPrice": 629.99,
+      "alertedAt": "2026-12-22"
+    },
+    "overclockers:BG-GRA-ASR-04037": {
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "alertedPrice": 629.99,
+      "alertedAt": "2026-12-22"
+    },
+    "overclockers:BG-GRA-GIG-04215": {
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "overclockers:BG-GRA-GIG-04240": {
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    "overclockers:BG-GRA-GIG-04243": {
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "alertedPrice": 689.99,
+      "alertedAt": "2026-12-22"
     },
     "overclockers:BG-GRA-PWC-04020": {
       "firstSeen": "2026-12-15",
