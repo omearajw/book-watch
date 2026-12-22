@@ -4062,6 +4062,10 @@
       "firstSeen": "2026-12-22",
       "lastSeen": "2026-12-22"
     },
+    "ebay:257911047300": {
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
     "ebay:265456121268": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-22"
@@ -12979,6 +12983,10 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
     },
+    "vinted:9367482088": {
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
     "vinted:9401125030": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
@@ -12987,6 +12995,30 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
     },
+    "vinted:9414521563": {
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "details": {
+        "description": "Direbound sable sorensen - In very good condition have some dents as they were they when they arrived Hardback",
+        "sellerReviews": 243,
+        "sellerStars": 4.9,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/04_012de_cLjuET9N8dwbSvyF4PyJWsBP/f800/91881a4a.webp?s=d5cfa095afbc830294d82a18a61cc4335beed03d",
+          "https://images1.vinted.net/t/02_011b3_6qqqBsRhF9aSsiZe9rR7gbVh/f800/3c2d29b2.webp?s=f2a92aa1be42f6d5ed5070f870740f8cd2ead1fd",
+          "https://images1.vinted.net/t/06_00b6d_AX8juW1Z4CgiTCpjwd1xcRi5/f800/2e9dc683.webp?s=b329ec6a014472034e0f01fa0d0f53d28a07b685",
+          "https://images1.vinted.net/t/02_00279_5ex5sWrbMh5pxYuCXow1Edz6/f800/ffd18166.webp?s=dd76a5c57158251fefac055b11aaa6245f3558e5",
+          "https://images1.vinted.net/t/04_00546_vpEYj3MUbbWTGBDNx8aJj8X7/f800/4d507500.webp?s=f7382341f4283ead6008598d954eeace66ea2fe9"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.1,
+          "looksLike": false
+        }
+      }
+    },
     "vinted:9445899598": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
@@ -12994,6 +13026,10 @@
     "vinted:9459460655": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
+    },
+    "vinted:9463928096": {
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
     },
     "vinted:9482699008": {
       "firstSeen": "2026-11-28",
@@ -13091,13 +13127,63 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
     },
+    "vinted:9614548170": {
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
     "vinted:9628016781": {
       "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-14"
     },
+    "vinted:9631736875": {
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "details": {
+        "description": "DireBound - Sable Sorensen Brand New - DireBound Sable Sorensen Brand new - just minor wear and tear from being on my shelf. Illustrated dust cover Hardback",
+        "sellerReviews": 185,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/01_00ac5_VF6okHPu4ayTnNzyyme3jfFf/f800/b4443a28.webp?s=0800c763e505bd6b37c4eccc26a70f6860c0be49",
+          "https://images1.vinted.net/t/04_007f7_zPkapr3CC6PLdHh4M9bHRu7m/f800/533c076e.webp?s=956af03bdd062644b0c6fdb91c3b27e02ab543b4",
+          "https://images1.vinted.net/t/02_00711_YR8RF9Uj1zo6pZrJ8PEPhv6f/f800/5b9b4ab9.webp?s=3d90cc779b7360171f26215fdf8b7332c2c831a3",
+          "https://images1.vinted.net/t/02_01657_nnN5yRUDfma7M25LhAv3C9Wh/f800/13239c76.webp?s=3ed94aac0751845987297035167433a191024732",
+          "https://images1.vinted.net/t/05_01891_cFQpqM4B5i16GjBBbaoDYHfh/f800/1c3590c7.webp?s=9216cca5beb4fcd7934b352bf0076c6afdff1296"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.14,
+          "looksLike": false
+        }
+      }
+    },
     "vinted:9634231543": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
+    },
+    "vinted:9642124232": {
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "details": {
+        "description": "Direbound - Sable Sorensen first edition first printing - First edition first print copy of Direbound. Standard hardback edition",
+        "sellerReviews": 218,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/04_00eb7_oPCWSsUjuFr5kaDE1mJLRnti/f800/077c8d38.webp?s=4c7e64a96afbe1b2e56a13356cc3dc37e7f7e13b",
+          "https://images1.vinted.net/t/05_011dd_DQ29BnuAyQrp5vvymJmXGPgH/f800/0463e8a1.webp?s=a277fbcabe1570539e6593f6453be360b00e5213",
+          "https://images1.vinted.net/t/06_01158_7eakDspUuKcDYhyyfdDzYcjP/f800/8d8afd7d.webp?s=94f2802a9126b6ae8777133c89b9df32007f30ca"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.13,
+          "looksLike": false
+        }
+      }
     },
     "vinted:9674753508": {
       "firstSeen": "2026-12-19",
@@ -13131,7 +13217,7 @@
     },
     "vinted:9676615349": {
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": {
         "description": "Direbound by Sable Sorensen - Hardback version of Direbound, as good as new.",
         "sellerReviews": 9,
@@ -13300,7 +13386,7 @@
     },
     "vinted:9822902490": {
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "details": {
         "description": "A5 Dire Bound Anassa and Cratos Hand Painted Watercolour Wolves. - Print is hand painted with watercolours 300gsm watercolour grade paper. Just one available. A5 size. Thank you for considering my hand painted artwork x Fairyloot | Direbound | Bookish",
         "sellerReviews": 198,
@@ -13328,7 +13414,7 @@
     },
     "vinted:9844394899": {
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     "vinted:9849460217": {
       "firstSeen": "2026-11-28",
@@ -13484,7 +13570,7 @@
     },
     "wob:10635069030673": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-12-22"
     },
     "wob:10748156215569": {
       "firstSeen": "2026-12-18",
