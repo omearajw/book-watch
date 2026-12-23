@@ -13016,6 +13016,31 @@
       "firstSeen": "2026-12-23",
       "lastSeen": "2026-12-23"
     },
+    "vinted:11305671850": {
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "details": {
+        "description": "Fairyloot Dire Bound - Fairyloot Direbound",
+        "sellerReviews": 374,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/05_01674_QP9Y4z4eFjurWoWB8tQPiYTn/f800/b3f047ec.webp?s=dbc62bb641a07abd60e698ace8a12314993c5c71",
+          "https://images1.vinted.net/t/05_00718_ELaKV7xKXDUd5Z1Y1MqmgPEK/f800/7341b5fb.webp?s=41d11ba05be644bcafcb48d4dd65c3ccbbcfb7b5",
+          "https://images1.vinted.net/t/04_00a11_6YqkruhvaRCRFKP8dViC62J7/f800/6e74f527.webp?s=cde75de359b56796326ea63581dbbacd1b6a8adc",
+          "https://images1.vinted.net/t/04_01e13_uqbzunbQiNUHzfAG8ne1C9Nc/f800/081e3ba9.webp?s=613c07fec270191dd4d340c59d642741c37c95f0"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.09,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 16.45,
+      "alertedAt": "2026-12-23"
+    },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
