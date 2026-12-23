@@ -4358,6 +4358,29 @@
       "firstSeen": "2026-12-22",
       "lastSeen": "2026-12-22"
     },
+    "ebay:267880502034": {
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "details": {
+        "description": "Fairyloot Direbound collectable sword replica (no live edge) approx 17cm total length black Pouch has some white marks on from factory",
+        "photos": [
+          "https://i.ebayimg.com/images/g/HiIAAeSwy6drK~Zd/s-l1600.jpg",
+          "https://i.ebayimg.com/images/g/xMgAAeSw1-trK~YY/s-l1600.jpg",
+          "https://i.ebayimg.com/images/g/KqMAAeSwLRlrK~Yg/s-l1600.jpg",
+          "https://i.ebayimg.com/images/g/KYIAAeSwSilrK~Y-/s-l1600.jpg",
+          "https://i.ebayimg.com/images/g/KboAAeSwGWxrK~ZI/s-l1600.jpg"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.09,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 28.6,
+      "alertedAt": "2026-12-23"
+    },
     "ebay:277702631929": {
       "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-23"
