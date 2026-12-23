@@ -6,7 +6,7 @@
         "ebay": "ok",
         "abebooks": "ok",
         "wob": "ok",
-        "amazon": "ok"
+        "amazon": "blocked"
       },
       "listings": [
         {
@@ -941,7 +941,7 @@
           "price": 28.96,
           "total": 39.84,
           "postage": "£10.88 postage",
-          "condition": "Very Good · seller 98.9% (1498718)",
+          "condition": "Very Good · seller 98.9% (1498735)",
           "url": "https://www.ebay.co.uk/itm/388539974988",
           "image": "https://i.ebayimg.com/images/g/yWUAAeSwWfppOUVA/s-l225.jpg",
           "strength": "other",
@@ -6298,7 +6298,7 @@
           "price": 829.99,
           "total": 829.99,
           "postage": "free UK delivery",
-          "condition": "New · seller 100.0% (9887)",
+          "condition": "New · seller 100.0% (9888)",
           "url": "https://www.ebay.co.uk/itm/168936111419",
           "image": "https://i.ebayimg.com/images/g/nU4AAeSwjtlrJY9p/s-l225.jpg",
           "strength": "other",
@@ -7773,7 +7773,7 @@
           "price": 1230.9,
           "total": 1230.9,
           "postage": "free UK delivery",
-          "condition": "New · seller 99.6% (7679)",
+          "condition": "New · seller 99.6% (7682)",
           "url": "https://www.ebay.co.uk/itm/287400574559",
           "image": "https://i.ebayimg.com/images/g/5EAAAeSw~DVqMmKx/s-l225.jpg",
           "strength": "other",
