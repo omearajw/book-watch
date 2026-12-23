@@ -5519,7 +5519,9 @@
     },
     "ebay:336946854490": {
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-23"
+      "lastSeen": "2026-12-23",
+      "alertedPrice": 395,
+      "alertedAt": "2026-12-23"
     },
     "ebay:336947163620": {
       "firstSeen": "2026-12-18",
