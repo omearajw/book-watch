@@ -7423,6 +7423,10 @@
       "alertedPrice": 396.2,
       "alertedAt": "2026-12-24"
     },
+    "ebay:801081558166": {
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25"
+    },
     "ebay:820074030532": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-25"
@@ -13590,7 +13594,7 @@
     },
     "vinted:9414521563": {
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-25",
       "details": {
         "description": "Direbound sable sorensen - In very good condition have some dents as they were they when they arrived Hardback",
         "sellerReviews": 243,
@@ -13622,7 +13626,7 @@
     },
     "vinted:9463928096": {
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-24"
+      "lastSeen": "2026-12-25"
     },
     "vinted:9482699008": {
       "firstSeen": "2026-11-28",
@@ -13705,6 +13709,30 @@
         }
       }
     },
+    "vinted:9496248284": {
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "details": {
+        "description": "Direbound - Pink hardcover Never read",
+        "sellerReviews": 484,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/02_00594_8TYc7koTt52fzGM8DcJKrQQD/f800/3479fbcc.webp?s=850c1e7cb4f53551c8a36bc12bdd5ec8079aee06",
+          "https://images1.vinted.net/t/04_0243b_xjByEyqJsmavibNpxpqZDrEm/f800/2a5365f4.webp?s=6e483239a157c17fdba2b0d468ea81e6a35f7457",
+          "https://images1.vinted.net/t/04_024b3_pW9bkMFhWps4uBxGhSpaMds1/f800/a51d341c.webp?s=4f0a957a4cdc2a623e5a67e97a6797d61076d441",
+          "https://images1.vinted.net/t/03_002f1_NZ7LG5QPovkvnjb7SRTR259C/f800/24f98ff7.webp?s=a45e4bb84df5959526c7060d90bd23c622779fac",
+          "https://images1.vinted.net/t/04_0145b_t4hyw8THTvq17YiUcuVpRzqj/f800/2b5420bb.webp?s=e754c7a38b66526cdf9396c4652c729bb5e02381"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.1,
+          "looksLike": false
+        }
+      }
+    },
     "vinted:9518268487": {
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30"
@@ -13748,7 +13776,7 @@
     },
     "vinted:9614548170": {
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-24"
+      "lastSeen": "2026-12-25"
     },
     "vinted:9628016781": {
       "firstSeen": "2026-12-11",
@@ -13784,7 +13812,7 @@
     },
     "vinted:9642124232": {
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "details": {
         "description": "Direbound - Sable Sorensen first edition first printing - First edition first print copy of Direbound. Standard hardback edition",
         "sellerReviews": 218,
@@ -13806,7 +13834,7 @@
     },
     "vinted:9651239586": {
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "details": {
         "description": "Dire Bound 🖤 - By Sable Sorensen Not read, some minor damage to cover sleeve (delivered like this), hardcover Want to try and make room #booktok #bookstagram #direbound #romantasy #romantasybook",
         "sellerReviews": 174,
@@ -14029,7 +14057,7 @@
     },
     "vinted:9822902490": {
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "details": {
         "description": "A5 Dire Bound Anassa and Cratos Hand Painted Watercolour Wolves. - Print is hand painted with watercolours 300gsm watercolour grade paper. Just one available. A5 size. Thank you for considering my hand painted artwork x Fairyloot | Direbound | Bookish",
         "sellerReviews": 198,
