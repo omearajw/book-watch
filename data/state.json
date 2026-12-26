@@ -60,13 +60,17 @@
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-12-26"
     },
+    "abebooks:32346005228": {
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26"
+    },
     "abebooks:32368714648": {
       "firstSeen": "2026-12-19",
       "lastSeen": "2026-12-19"
     },
     "abebooks:32368727374": {
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     "abebooks:32368728397": {
       "firstSeen": "2026-12-01",
@@ -146,11 +150,11 @@
     },
     "abebooks:32441625433": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     "abebooks:32446750382": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-26"
     },
     "abebooks:32448991911": {
       "firstSeen": "2026-11-23",
@@ -166,13 +170,13 @@
     },
     "abebooks:32458789216": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-26"
     },
     "abebooks:32463436267": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
-      "alertedPrice": 34.82,
-      "alertedAt": "2026-12-01"
+      "lastSeen": "2026-12-26",
+      "alertedPrice": 30,
+      "alertedAt": "2026-12-26"
     },
     "abebooks:32464246479": {
       "firstSeen": "2026-12-01",
@@ -188,11 +192,15 @@
     },
     "abebooks:32478337986": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-26"
     },
     "abebooks:32486306652": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-26"
+    },
+    "abebooks:32490874271": {
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26"
     },
     "abebooks:32496369433": {
       "firstSeen": "2026-11-27",
@@ -224,9 +232,13 @@
     },
     "abebooks:32523392178": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-26"
     },
     "abebooks:32529831373": {
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26"
+    },
+    "abebooks:32531478496": {
       "firstSeen": "2026-12-26",
       "lastSeen": "2026-12-26"
     },
@@ -246,7 +258,11 @@
     },
     "abebooks:32546039714": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-26"
+    },
+    "abebooks:32549978443": {
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26"
     },
     "abebooks:32551533555": {
       "firstSeen": "2026-12-01",
@@ -263,6 +279,10 @@
     "abebooks:32555617064": {
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-12-05"
+    },
+    "abebooks:32559963107": {
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26"
     },
     "abebooks:32562961226": {
       "firstSeen": "2026-11-24",
@@ -286,7 +306,7 @@
     },
     "abebooks:32568565349": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-26"
     },
     "abebooks:32569335082": {
       "firstSeen": "2026-12-02",
@@ -302,7 +322,7 @@
     },
     "abebooks:32570531822": {
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19"
+      "lastSeen": "2026-12-26"
     },
     "abebooks:32570559556": {
       "firstSeen": "2026-12-04",
@@ -349,6 +369,20 @@
     "abebooks:32581453110": {
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-26"
+    },
+    "abebooks:32585083101": {
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26"
+    },
+    "abebooks:32585189757": {
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26"
+    },
+    "abebooks:32585501006": {
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "alertedPrice": 36.35,
+      "alertedAt": "2026-12-26"
     },
     "amazon:B0006TL9W8": {
       "firstSeen": "2026-11-26",
@@ -14298,7 +14332,7 @@
     },
     "vinted:9822902490": {
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "details": {
         "description": "A5 Dire Bound Anassa and Cratos Hand Painted Watercolour Wolves. - Print is hand painted with watercolours 300gsm watercolour grade paper. Just one available. A5 size. Thank you for considering my hand painted artwork x Fairyloot | Direbound | Bookish",
         "sellerReviews": 198,
