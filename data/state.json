@@ -226,6 +226,10 @@
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-01"
     },
+    "abebooks:32529831373": {
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26"
+    },
     "abebooks:32531505794": {
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-17"
@@ -5304,6 +5308,24 @@
     "ebay:307352993311": {
       "firstSeen": "2026-12-25",
       "lastSeen": "2026-12-26"
+    },
+    "ebay:317125840494": {
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "details": {
+        "description": "Can't find what you're looking for? Home page About us Feedback Payment Delivery Customer Service Contact us Shop by Price &#36;10.34 &#36;10.35 - &#36;12.34 &#36;12.35 - &#36;14.34 &#36;14.35 - &#36;16.34 &#36;16.35+ Shop pages Home page Payment Delivery Customer Service About the seller Need help? Send an eBay message Newsletter Add World of Books to your favourites and receive email newsletters about special promotions! General Interest Direbound (The Wolves of Ruin) Product Details: Category: Books ISBN: 1965695035 Title: Direbound (The Wolves of Ruin) The Fast Free Shipping Author: Sorensen, Sable Publisher: Swiftstone Media Year Published: 2025 Number of Pages: 608 Book Binding: Paperback / softback Prizes: Book Condition: GOOD SKU: CIN1965695035G Item description Please note, the image is for illustrative purposes only, actual book cover, binding and edition may vary. Payment Delivery Customer Service About Us We only accept payments made through PayPal, either via a credit / debit card or a PayPal account. The average shipping times for our orders are as follows: North America: 2-9 Days If for some reason your order has not arrived within 15 Business days please get in contact with us so that we can help you. World of Books USA offer a hassle free money back guarantee for your product, (excluding shipping & handling). We are committed to ensuring each customer is entirely satisfied with their purchase and our service. If you have any issues or concerns, please contact our customer service team within 60 days of purchase and they will be more than happy to help. World of Books USA was founded in 2005. We offer great value books on a wide range of subjects and we now ship over two million orders each year to satisfied customers throughout the world. We take great pride in our prompt delivery, first class customer service and excellent feedback. While we do our best to provide good quality books for you to read, there is no escaping the fact that it has been ow",
+        "photos": [
+          "https://i.ebayimg.com/images/g/J~0AAeSwITNpOVSP/s-l1600.jpg",
+          "https://i.ebayimg.com/images/g/-TIAAeSwgf9pOVSP/s-l1600.jpg"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.17,
+          "looksLike": false
+        }
+      }
     },
     "ebay:318673640117": {
       "firstSeen": "2026-11-28",
