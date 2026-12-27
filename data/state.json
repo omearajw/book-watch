@@ -556,7 +556,7 @@
     },
     "amazon:B003VVVQA8": {
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-26"
+      "lastSeen": "2026-12-27"
     },
     "amazon:B004HXF5ZG": {
       "firstSeen": "2026-11-23",
@@ -5862,6 +5862,10 @@
     "ebay:336962184803": {
       "firstSeen": "2026-12-26",
       "lastSeen": "2026-12-26"
+    },
+    "ebay:336963902087": {
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27"
     },
     "ebay:355138824458": {
       "firstSeen": "2026-11-30",
