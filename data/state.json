@@ -13643,6 +13643,30 @@
       "firstSeen": "2026-12-26",
       "lastSeen": "2026-12-27"
     },
+    "vinted:11327038894": {
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "details": {
+        "description": "FairyLoot Direbound Sword - Direbound sword replica",
+        "sellerReviews": 61,
+        "sellerStars": 4.9,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/04_002aa_P8UGHyu6319YwmkZ2iJS6efU/f800/209fbf7b.webp?s=3249291dada78d69852b7da781fef539018fe624",
+          "https://images1.vinted.net/t/05_004bb_1giDRWdgu4giUeqPqkjbc3B2/f800/7813d70c.webp?s=3533103bb94978c5caa8779df6394ad182f1b1f0",
+          "https://images1.vinted.net/t/06_01d74_PcWEytynitSBmznv42MNzn47/f800/1daeb896.webp?s=df94cb6ffd9a6e5fff7153fe30360295bb34bf35"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.12,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 9.1,
+      "alertedAt": "2026-12-27"
+    },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
