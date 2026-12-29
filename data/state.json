@@ -14536,6 +14536,31 @@
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
     },
+    "vinted:9310730585": {
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "details": {
+        "description": "Direbound signed edition - Unread signed edition",
+        "sellerReviews": 25,
+        "sellerStars": 4.8,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/04_011f2_Ljo7NYDVPawruhLcEndus6s7/f800/2ecb410a.webp?s=5924ccbec994c42b450f6995661663f1c1d20210",
+          "https://images1.vinted.net/t/02_0046c_nzFUTvqyhRQeWUukBLpQtn3B/f800/7958189e.webp?s=95b3a5c9be3ed44ca3b95d63be94b3ba27ba8332",
+          "https://images1.vinted.net/t/02_00582_8z8fMgcrjDM2M1LFUfeUn4QB/f800/d62dad3b.webp?s=c62cf76006d8b86f180305d6f25cb17ba6144f3a",
+          "https://images1.vinted.net/t/04_024f2_R9QMYa53ew4tjfx4DwFExYua/f800/91614928.webp?s=aa5cde3cdf6ab374a0c686b95513b07aae8a2fc4"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.33,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 19.6,
+      "alertedAt": "2026-12-29"
+    },
     "vinted:9342536549": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
