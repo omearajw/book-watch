@@ -62,7 +62,7 @@
     },
     "abebooks:32346005228": {
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-29"
     },
     "abebooks:32368714648": {
       "firstSeen": "2026-12-19",
@@ -75,6 +75,10 @@
     "abebooks:32368728397": {
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-01"
+    },
+    "abebooks:32370323385": {
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
     },
     "abebooks:32374389039": {
       "firstSeen": "2026-12-19",
@@ -166,10 +170,14 @@
     },
     "abebooks:32446750382": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-29"
     },
     "abebooks:32448991911": {
       "firstSeen": "2026-11-23",
+      "lastSeen": "2026-12-29"
+    },
+    "abebooks:32452347866": {
+      "firstSeen": "2026-12-29",
       "lastSeen": "2026-12-29"
     },
     "abebooks:32456560029": {
@@ -190,13 +198,13 @@
     },
     "abebooks:32463436267": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-29",
       "alertedPrice": 30,
       "alertedAt": "2026-12-26"
     },
     "abebooks:32464246479": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-29"
     },
     "abebooks:32470374580": {
       "firstSeen": "2026-12-28",
@@ -252,7 +260,7 @@
     },
     "abebooks:32523392178": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-29"
     },
     "abebooks:32524424211": {
       "firstSeen": "2026-12-27",
@@ -286,7 +294,7 @@
     },
     "abebooks:32546039714": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-29"
     },
     "abebooks:32546516473": {
       "firstSeen": "2026-12-27",
@@ -314,7 +322,7 @@
     },
     "abebooks:32559963107": {
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-29"
     },
     "abebooks:32562961226": {
       "firstSeen": "2026-11-24",
@@ -392,9 +400,9 @@
     },
     "abebooks:32577457607": {
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-27",
-      "alertedPrice": 34.35,
-      "alertedAt": "2026-12-27"
+      "lastSeen": "2026-12-29",
+      "alertedPrice": 32.78,
+      "alertedAt": "2026-12-29"
     },
     "abebooks:32577807795": {
       "firstSeen": "2026-12-13",
@@ -414,7 +422,7 @@
     },
     "abebooks:32585083101": {
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-29"
     },
     "abebooks:32585189757": {
       "firstSeen": "2026-12-26",
@@ -2831,6 +2839,10 @@
     "ebay:168953708362": {
       "firstSeen": "2026-12-28",
       "lastSeen": "2026-12-28"
+    },
+    "ebay:168956239811": {
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
     },
     "ebay:175000924226": {
       "firstSeen": "2026-12-16",
