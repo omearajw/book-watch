@@ -568,7 +568,15 @@
     },
     "amazon:B003LHGS5K": {
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-23"
+      "lastSeen": "2026-12-29"
+    },
+    "amazon:B003LHIFU6": {
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "amazon:B003LHJT60": {
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
     },
     "amazon:B003LHJZ1E": {
       "firstSeen": "2026-11-23",
@@ -1084,7 +1092,7 @@
     },
     "amazon:B0H3BY99XB": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-24"
+      "lastSeen": "2026-12-29"
     },
     "amazon:B0H4VBYKBM": {
       "firstSeen": "2026-11-29",
@@ -1093,6 +1101,10 @@
     "amazon:B0H4VC4HH5": {
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-12-21"
+    },
+    "amazon:B0H8ZKNS9X": {
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
     },
     "amazon:B0H96F1895": {
       "firstSeen": "2026-12-05",
@@ -10537,7 +10549,7 @@
     },
     "overclockers:FS-1FH-OG": {
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-28"
+      "lastSeen": "2026-12-29"
     },
     "overclockers:FS-PB11-EP": {
       "firstSeen": "2026-11-29",
