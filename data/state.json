@@ -4889,6 +4889,10 @@
       "firstSeen": "2026-12-28",
       "lastSeen": "2026-12-29"
     },
+    "ebay:267885574477": {
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
     "ebay:277702631929": {
       "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-29"
@@ -14416,6 +14420,76 @@
       "firstSeen": "2026-12-29",
       "lastSeen": "2026-12-29"
     },
+    "vinted:11356607661": {
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "details": {
+        "description": "Direbound - Sable Sorensen - Direbound - Sable Sorensen New, never read",
+        "sellerReviews": 81,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/06_01853_rLiNo1dv193v7eZxhkqDZ3cf/f800/efbbd0c7.webp?s=0d7afb8fd9dfd45b9a607396db2f65af927bf89d",
+          "https://images1.vinted.net/t/06_01719_up7gkYwoyJLWCFjJBoBBPEEG/f800/d67c8124.webp?s=d688bb0d9609c1cb343c32ca37f8d6b76876d090",
+          "https://images1.vinted.net/t/06_009df_46L53ag2oZh9j8NiTpfjf35m/f800/b6898e27.webp?s=a6c4bcc3c89483a5441ec785d23798e7c65ffd95"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.13,
+          "looksLike": false
+        }
+      }
+    },
+    "vinted:11357946187": {
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    "vinted:11361051233": {
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "details": {
+        "description": "FairyLoot Direbound Sword - FairyLoot Direbound sword replica.",
+        "sellerReviews": 246,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/03_00ff0_MSXKEX6uLhwB6JTzuUcfi68n/f800/4b2d16dd.webp?s=7e50a9182d7faac6f4bdfa91abf72d0389876c72"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.04,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 7,
+      "alertedAt": "2026-12-29"
+    },
+    "vinted:11361330502": {
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "details": {
+        "description": "Direbound by Sable Sorensen indie/oop - Out of print indie version Never read",
+        "sellerReviews": 193,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/02_023ab_zVnrCybVpNY7GTmu9N25bLF4/f800/8cdee085.webp?s=47cb14eeb31d03a13984e2d53c67e11da25ee4cc",
+          "https://images1.vinted.net/t/05_01264_W1WJrzXiVnSTSkye8vVFbK3e/f800/2998c638.webp?s=c7b9717c92149d7dca423ef1cac9778db12caa5e",
+          "https://images1.vinted.net/t/02_00144_Ju6tpqrGkHJX4ojsEABC8SoK/f800/eca53bbf.webp?s=10f901052be2dd1e42eca4675dc4b5a136c4f394"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.11,
+          "looksLike": false
+        }
+      }
+    },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
@@ -14938,7 +15012,7 @@
     },
     "vinted:9589552134": {
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-29",
       "details": {
         "description": "Direbound Hardcover - New, never read.",
         "sellerReviews": 26,
