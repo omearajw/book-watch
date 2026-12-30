@@ -14604,7 +14604,7 @@
     },
     "vinted:11363410976": {
       "firstSeen": "2026-12-29",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     "vinted:11365184766": {
       "firstSeen": "2026-12-30",
@@ -14624,6 +14624,30 @@
         "direbound-fairyloot": {
           "refs": "9e4dbe8d02201d65",
           "score": 0.09,
+          "looksLike": false
+        }
+      }
+    },
+    "vinted:11370108043": {
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "details": {
+        "description": "Direbound hardback - Never read",
+        "sellerReviews": 25,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/05_01c86_P1eReD6Nk3fS2SxfqpzKX5Rp/f800/ac659a27.webp?s=5df67280b075c0971d833e0ad031740bdd502137",
+          "https://images1.vinted.net/t/02_016ab_KhcqqdbnHoxSJZdsAcJdcKAQ/f800/e6a3f535.webp?s=4f17c8db0e0044e32dbaa3e05a5790ff0f2759d8",
+          "https://images1.vinted.net/t/01_00fd3_w51pcDiNFX9q8jW8rX5ZuivK/f800/39899142.webp?s=ff0ebb4a66e54ebe8c283b653fed056c5229ffec",
+          "https://images1.vinted.net/t/06_00233_f5oL1Pp5MUcSnSwd4iMm4WPM/f800/79fabd23.webp?s=3593fb1cdaa29f56606b8e809a23bad3be68cf70",
+          "https://images1.vinted.net/t/04_01ff9_nqHTNzahTJYW3R2JEq7YTs3g/f800/987f6e26.webp?s=fee98561ab27dd231dd9618b7b233ca1bd6dab69"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.11,
           "looksLike": false
         }
       }
@@ -15150,7 +15174,7 @@
     },
     "vinted:9589552134": {
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "details": {
         "description": "Direbound Hardcover - New, never read.",
         "sellerReviews": 26,
