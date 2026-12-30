@@ -11069,6 +11069,10 @@
       "firstSeen": "2026-12-27",
       "lastSeen": "2026-12-29"
     },
+    "overclockers:LAP-MDN-08813": {
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30"
+    },
     "overclockers:LAP-MSI-08496": {
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02"
@@ -13588,7 +13592,7 @@
     },
     "vinted:11077466261": {
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-30",
       "details": {
         "description": "Direbound US Deluxe Edition - Direbound US Deluxe edition. Brand new and unread. Has been sat on the shelf so may show signs of light shelf wear but perfect otherwise. Just clearing some space ✨ Check out my other listings!",
         "sellerReviews": 5,
@@ -14665,6 +14669,74 @@
           "looksLike": false
         }
       }
+    },
+    "vinted:11371900884": {
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "details": {
+        "description": "Dire Bound - Sable Sorensen - Hardback copy of Direbound. The book has some shelfware so please make sure you are happy with this before buying.",
+        "sellerReviews": 0,
+        "sellerStars": 0,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/03_0098f_JxQQLniPn5fH4g4RxeYSmUkH/f800/23d610fb.webp?s=cc4a73f8893dcc67eccc8c7400c3f1dd33bebd5b",
+          "https://images1.vinted.net/t/05_0238f_Xf6Fdj4mX3wkrGpLB91m3yRa/f800/7421af39.webp?s=062ed6f0f6fda6a2524c9965d920248dbebd95b8",
+          "https://images1.vinted.net/t/01_016ca_LG8YAsKKMWCaxbiKEPvydzLd/f800/e398f7ea.webp?s=798a895882d3ae45d9ab9f6f64a0f4be6cbf5939",
+          "https://images1.vinted.net/t/06_00990_LT8fbpiyMcrTSXZkPBqJWFSs/f800/88d31c5c.webp?s=2853f80b3b4efca7768edf4aa68fb2511d4a0483",
+          "https://images1.vinted.net/t/01_01325_wiZ4RJdBZRP7heFvGTxnPnbZ/f800/44273165.webp?s=9b55627527bbb8880d683257255cd1404b183868"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.61,
+          "looksLike": false
+        }
+      }
+    },
+    "vinted:11372167453": {
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "details": {
+        "description": "Direbound by Sable Sorensen - Direbound by Sable Sorensen, hardback edition. In very good condition, only read once. Some creasing to dust jacket, see photos.",
+        "sellerReviews": 47,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/01_0224a_XZ8d7nhBgGkeqqWjQSw7D8yS/f800/8d699c74.webp?s=8796225fc4cf501df13bf87792f5cfdfcaf0c02a",
+          "https://images1.vinted.net/t/05_01a96_ExPekyboeLUCd7FnNxffNzti/f800/f916a36c.webp?s=07e94e7ad86f827f57443804d92d8de49df6d693",
+          "https://images1.vinted.net/t/06_017a7_LkyZLYn7TNVh55cNEydAzHkm/f800/92cf0bae.webp?s=f23eb1f7e8d4dcb4634c265d2576a050b810dbbd"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.1,
+          "looksLike": false
+        }
+      }
+    },
+    "vinted:11373546225": {
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "details": {
+        "description": "Fairyloot Direbound Replica - Never been used. Unwanted gift. Smoke & pet free home",
+        "sellerReviews": 170,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/04_0188b_V8Q8ZPWHxe54sc9YsPEizduJ/f800/1e9512ab.webp?s=53168e39e83b56536fdb27c449cf044b6ef6f42b"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.05,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 16.45,
+      "alertedAt": "2026-12-30"
     },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
