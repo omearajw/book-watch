@@ -136,6 +136,12 @@
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-01"
     },
+    "abebooks:32427933500": {
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "alertedPrice": 24.12,
+      "alertedAt": "2026-12-30"
+    },
     "abebooks:32431558217": {
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-12-17"
@@ -3198,7 +3204,7 @@
     },
     "ebay:188747720266": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-15"
+      "lastSeen": "2026-12-30"
     },
     "ebay:188756782534": {
       "firstSeen": "2026-11-28",
@@ -9973,6 +9979,10 @@
       "firstSeen": "2026-12-30",
       "lastSeen": "2026-12-30"
     },
+    "ebay:920308414886": {
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30"
+    },
     "ebay:940009506614": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-30"
@@ -10105,6 +10115,10 @@
     },
     "ebay:940200821458": {
       "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-30"
+    },
+    "ebay:940205168586": {
+      "firstSeen": "2026-12-30",
       "lastSeen": "2026-12-30"
     },
     "ebay:960114339224": {
@@ -11016,6 +11030,10 @@
     "overclockers:LAP-ASU-09470": {
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-26"
+    },
+    "overclockers:LAP-ASU-09751": {
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30"
     },
     "overclockers:LAP-GIG-07592": {
       "firstSeen": "2026-12-15",
