@@ -4319,6 +4319,10 @@
       "firstSeen": "2026-12-30",
       "lastSeen": "2026-12-30"
     },
+    "ebay:237287296400": {
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30"
+    },
     "ebay:255514216623": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-30"
@@ -14736,6 +14740,32 @@
         }
       },
       "alertedPrice": 16.45,
+      "alertedAt": "2026-12-30"
+    },
+    "vinted:11373852156": {
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "details": {
+        "description": "Signed Direbound - Great condition Smoke free home Signed",
+        "sellerReviews": 40,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/05_011c8_SAqCMegRi49GggTvuJEnJEUC/f800/73b9d4bb.webp?s=22480a9e09f4aacbfa52cd806fd25ed954428ac1",
+          "https://images1.vinted.net/t/05_00cf1_Fo8s8zEjpCkjtoBgVGsWgMTL/f800/e068d6db.webp?s=dd5b37d02d60a45678828fe3666e870c2e589ed3",
+          "https://images1.vinted.net/t/06_019a0_wuZ7woapueJQJcJrc77ffhL2/f800/42cd162a.webp?s=35595a15ecb94a16982f725d56c12c7677abb2cb",
+          "https://images1.vinted.net/t/05_01bda_fr2L6kPhm9EhwLVzgb4SQKBn/f800/32ecabce.webp?s=285ceeca974f0fc469619c8c8fe995ea5cdef32b",
+          "https://images1.vinted.net/t/02_00ddd_VEmw8VJh8x4ejEZXmcMVUMSQ/f800/7aff5290.webp?s=dbf5500c987de3228243b3e0bb831ba662dd05a3"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.12,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 13.3,
       "alertedAt": "2026-12-30"
     },
     "vinted:5993303450": {
