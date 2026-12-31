@@ -10741,6 +10741,12 @@
       "firstSeen": "2026-12-30",
       "lastSeen": "2026-12-31"
     },
+    "ebay:960370990487": {
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "alertedPrice": 368.6,
+      "alertedAt": "2026-12-31"
+    },
     "overclockers:BG-1BB-EK": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-31"
