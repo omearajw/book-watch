@@ -66,7 +66,7 @@
     },
     "abebooks:32346005228": {
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     "abebooks:32368714648": {
       "firstSeen": "2026-12-19",
@@ -82,7 +82,7 @@
     },
     "abebooks:32370323385": {
       "firstSeen": "2026-12-29",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     "abebooks:32374389039": {
       "firstSeen": "2026-12-19",
@@ -180,7 +180,7 @@
     },
     "abebooks:32446750382": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     "abebooks:32448991911": {
       "firstSeen": "2026-11-23",
@@ -204,17 +204,17 @@
     },
     "abebooks:32458789216": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     "abebooks:32463436267": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "alertedPrice": 30,
       "alertedAt": "2026-12-26"
     },
     "abebooks:32464246479": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     "abebooks:32470374580": {
       "firstSeen": "2026-12-28",
@@ -230,11 +230,11 @@
     },
     "abebooks:32478337986": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     "abebooks:32486306652": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     "abebooks:32490874271": {
       "firstSeen": "2026-12-26",
@@ -270,7 +270,7 @@
     },
     "abebooks:32523392178": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     "abebooks:32524424211": {
       "firstSeen": "2026-12-27",
@@ -292,7 +292,7 @@
     },
     "abebooks:32531478496": {
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     "abebooks:32531505794": {
       "firstSeen": "2026-12-01",
@@ -310,7 +310,7 @@
     },
     "abebooks:32546039714": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     "abebooks:32546516473": {
       "firstSeen": "2026-12-27",
@@ -318,7 +318,7 @@
     },
     "abebooks:32549978443": {
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     "abebooks:32551533555": {
       "firstSeen": "2026-12-01",
@@ -338,7 +338,7 @@
     },
     "abebooks:32559963107": {
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     "abebooks:32562961226": {
       "firstSeen": "2026-11-24",
@@ -362,7 +362,7 @@
     },
     "abebooks:32568565349": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     "abebooks:32569335082": {
       "firstSeen": "2026-12-02",
@@ -382,7 +382,7 @@
     },
     "abebooks:32570531822": {
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     "abebooks:32570559556": {
       "firstSeen": "2026-12-04",
@@ -416,7 +416,7 @@
     },
     "abebooks:32577457607": {
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "alertedPrice": 32.78,
       "alertedAt": "2026-12-29"
     },
@@ -438,7 +438,7 @@
     },
     "abebooks:32585083101": {
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     "abebooks:32585189757": {
       "firstSeen": "2026-12-26",
@@ -8931,6 +8931,10 @@
       "firstSeen": "2026-12-31",
       "lastSeen": "2026-12-31"
     },
+    "ebay:840265105770": {
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31"
+    },
     "ebay:860023049172": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-27"
@@ -14862,6 +14866,10 @@
         }
       }
     },
+    "vinted:11370820965": {
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31"
+    },
     "vinted:11371900884": {
       "firstSeen": "2026-12-30",
       "lastSeen": "2026-12-31",
@@ -15007,7 +15015,7 @@
           "looksLike": false
         }
       },
-      "alertedPrice": 11.2,
+      "alertedPrice": 9.1,
       "alertedAt": "2026-12-31"
     },
     "vinted:11382820295": {
@@ -15032,6 +15040,14 @@
           "looksLike": false
         }
       }
+    },
+    "vinted:11383979192": {
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31"
+    },
+    "vinted:11387030677": {
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31"
     },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
