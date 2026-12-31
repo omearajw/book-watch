@@ -14892,6 +14892,83 @@
       "alertedPrice": 11.2,
       "alertedAt": "2026-12-31"
     },
+    "vinted:11381701238": {
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31"
+    },
+    "vinted:11382042012": {
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "details": {
+        "description": "Direbound sable Sorensen - Brand new may have some wear from the bookshelf but never read",
+        "sellerReviews": 191,
+        "sellerStars": 4.8,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/03_00192_EYTf9kEaZyatJ45efbfk1xC5/f800/389a5b51.webp?s=924ac203597341d776a425a22d734a384e9c8215",
+          "https://images1.vinted.net/t/06_016b8_ojMGpvWymuDrt2s3FYbw9HMR/f800/be2b21b0.webp?s=0da939e294c56397cdedceba65fb6b37e7ead69d"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.12,
+          "looksLike": false
+        }
+      }
+    },
+    "vinted:11382310379": {
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31"
+    },
+    "vinted:11382758985": {
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "details": {
+        "description": "Direbound Hardback - Only selling due to having the special edition. Never read and I’m really good condition as it’s just sat on my shelf.",
+        "sellerReviews": 26,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/02_01efa_oHeLD1dkigH5RWA9gS5y1Aov/f800/fff4db58.webp?s=c4e73290b7c7b34d59718dd49586ab7913ce444f",
+          "https://images1.vinted.net/t/06_02436_sdWKpjhu93Q3xdZMoFy5qTsa/f800/596a583e.webp?s=626d8c6a49560c3430f8e834ba39f22020e27938",
+          "https://images1.vinted.net/t/04_01133_Wbe7hAF4WrnSLare6a4TmXvY/f800/19a94c87.webp?s=31af1de1592461a3c5edf7d3346dce8065f45002",
+          "https://images1.vinted.net/t/03_015df_FAAK96Axse2PyrUE2c3w6YKX/f800/f4f3d7de.webp?s=aefce28d6891f423362f9867080083e176616ee1"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.12,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 11.2,
+      "alertedAt": "2026-12-31"
+    },
+    "vinted:11382820295": {
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "details": {
+        "description": "Direbound Hardback - Direbound Hardback by Sable Sorensen Bought brand new, never read (got it on kindle instead!) Placed on a bookshelf, away from direct sunlight & has no damage. From a pet free and smoke free home ✨",
+        "sellerReviews": 35,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/01_021a9_z7pZyQwByHN5FnFycTPfY7tL/f800/32d47560.webp?s=63a735772f77ae079f43a695f10f3d779439074a",
+          "https://images1.vinted.net/t/01_0126c_xY5LTfRvTb84SvJzT4e4BHJ3/f800/3c8c7be0.webp?s=fcb815ab385bc71ed88a9f4aa8aed0a6dececea7",
+          "https://images1.vinted.net/t/02_002ed_yczCpNtsMLyXg7FLCHri8yLf/f800/d70dd9be.webp?s=2c1678450d0958511c7772abe2880de93c525baf",
+          "https://images1.vinted.net/t/01_013ee_TYAv2weBvFYFxxcrFYhdXoPw/f800/f530a656.webp?s=b3d726e0dd5ec80d05a76b9255c6f21a55f400ba"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.11,
+          "looksLike": false
+        }
+      }
+    },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-12-16"
