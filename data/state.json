@@ -1987,6 +1987,10 @@
       "firstSeen": "2027-01-01",
       "lastSeen": "2027-01-01"
     },
+    "ebay:128281458163": {
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01"
+    },
     "ebay:134389234059": {
       "firstSeen": "2026-12-16",
       "lastSeen": "2027-01-01"
@@ -15214,6 +15218,36 @@
     "vinted:11389839758": {
       "firstSeen": "2027-01-01",
       "lastSeen": "2027-01-01"
+    },
+    "vinted:11396166962": {
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01"
+    },
+    "vinted:11398782890": {
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "details": {
+        "description": "Direbound - Sable Sorensen - • Bookshop Exclusive Edition (hardback, *not signed*). • Good condition, has never been read so has just been sat on a bookshelf. • Some damage to dust jacket from where it was delivered - the last 3 photos show this but happy to send further photos upon request. • Also have the 2nd book ‘Furybound’ listed.",
+        "sellerReviews": 153,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/05_0010d_UnXYTz8ANnYowyuexrmHf9mC/f800/8e8d0f5b.webp?s=f106f89ef3de55109d972edceb567d6bc4b25648",
+          "https://images1.vinted.net/t/05_02312_Sgen5rU7e3AWjFQUjHCJe1MM/f800/455c7124.webp?s=19b961d0b4ff7db375935800daf6d6bde36ccea8",
+          "https://images1.vinted.net/t/05_0176b_xXFxQ7k7tdxDz5mL9bPNYz7x/f800/7d012a0a.webp?s=d8c143ea0530f4dddb4e7daa0a5f82c67f356cb2",
+          "https://images1.vinted.net/t/05_01be3_B5mdwwNXBRM6MGXxPvqNrjH4/f800/1d3411dc.webp?s=9364b9542fa574d0ac0835f4adae154e10469483",
+          "https://images1.vinted.net/t/01_0248f_K8axoDobKzijBowdwNZntSdK/f800/253ce9a0.webp?s=e24863924f7a678af5e9795cbd24f81269d1975f"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.19,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 21.7,
+      "alertedAt": "2027-01-01"
     },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
