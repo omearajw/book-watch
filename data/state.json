@@ -15054,7 +15054,25 @@
     },
     "vinted:11381701238": {
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-01",
+      "details": {
+        "description": "Fairyloot Direbound by Sable Sorensen - Direbound by Sable Sorensen Fairyloot item from November 2026 YA box #fairyloot #direbound #illumicrate #owlcrate",
+        "sellerReviews": 180,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/06_0203c_x9rpSPQNEbvjpvLDULGLyq1z/f800/782798f7.webp?s=b5748717438d2068f52465b96c13e203deec7314"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.04,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 32.2,
+      "alertedAt": "2027-01-01"
     },
     "vinted:11382042012": {
       "firstSeen": "2026-12-31",
@@ -15135,6 +15153,10 @@
     },
     "vinted:11387030677": {
       "firstSeen": "2026-12-31",
+      "lastSeen": "2027-01-01"
+    },
+    "vinted:11389839758": {
+      "firstSeen": "2027-01-01",
       "lastSeen": "2027-01-01"
     },
     "vinted:5993303450": {
@@ -15822,7 +15844,7 @@
     },
     "vinted:9702314703": {
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "details": {
         "description": "Direbound - sable sorenson (hardback) - First in A wolves of Ruin series Check pictures for good look Read once and kept on shelf but replaced with special edition",
         "sellerReviews": 347,
