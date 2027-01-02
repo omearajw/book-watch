@@ -6,7 +6,7 @@
     },
     "abebooks:32252767262": {
       "firstSeen": "2026-11-29",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     "abebooks:32252788547": {
       "firstSeen": "2026-11-23",
@@ -34,7 +34,7 @@
     },
     "abebooks:32285520127": {
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-02"
     },
     "abebooks:32285524360": {
       "firstSeen": "2026-11-23",
@@ -46,11 +46,11 @@
     },
     "abebooks:32331398073": {
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19"
+      "lastSeen": "2027-01-02"
     },
     "abebooks:32331519565": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     "abebooks:32331530193": {
       "firstSeen": "2026-11-23",
@@ -70,7 +70,7 @@
     },
     "abebooks:32368714648": {
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19"
+      "lastSeen": "2027-01-02"
     },
     "abebooks:32368727374": {
       "firstSeen": "2026-11-29",
@@ -86,7 +86,7 @@
     },
     "abebooks:32374389039": {
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19"
+      "lastSeen": "2027-01-02"
     },
     "abebooks:32374727470": {
       "firstSeen": "2026-11-23",
@@ -98,10 +98,14 @@
     },
     "abebooks:32374732405": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     "abebooks:32393100836": {
       "firstSeen": "2026-11-23",
+      "lastSeen": "2027-01-02"
+    },
+    "abebooks:32393681437": {
+      "firstSeen": "2027-01-02",
       "lastSeen": "2027-01-02"
     },
     "abebooks:32401666818": {
@@ -122,7 +126,7 @@
     },
     "abebooks:32423455376": {
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19"
+      "lastSeen": "2027-01-02"
     },
     "abebooks:32423456021": {
       "firstSeen": "2026-11-23",
@@ -130,7 +134,7 @@
     },
     "abebooks:32425940949": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     "abebooks:32426975466": {
       "firstSeen": "2026-12-01",
@@ -164,7 +168,7 @@
     },
     "abebooks:32441600242": {
       "firstSeen": "2026-11-29",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     "abebooks:32441620553": {
       "firstSeen": "2026-11-23",
@@ -192,7 +196,7 @@
     },
     "abebooks:32456560029": {
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19"
+      "lastSeen": "2027-01-02"
     },
     "abebooks:32456567506": {
       "firstSeen": "2026-11-29",
@@ -382,7 +386,7 @@
     },
     "abebooks:32570531822": {
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-02"
     },
     "abebooks:32570559556": {
       "firstSeen": "2026-12-04",
@@ -984,7 +988,7 @@
     },
     "amazon:B0CS6Z9DJK": {
       "firstSeen": "2026-12-28",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     "amazon:B0CSCHXJMD": {
       "firstSeen": "2026-12-17",
@@ -1048,15 +1052,15 @@
     },
     "amazon:B0FBQ3N4BR": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     "amazon:B0FC6Z7JB4": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     "amazon:B0FGDRDGMG": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     "amazon:B0FGQK8JQ8": {
       "firstSeen": "2026-12-11",
@@ -1092,7 +1096,7 @@
     },
     "amazon:B0G2YJ2KQ8": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     "amazon:B0G4XWSRBH": {
       "firstSeen": "2026-11-23",
@@ -1136,7 +1140,7 @@
     },
     "amazon:B0GY76R8BH": {
       "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2027-01-02"
     },
     "amazon:B0H11YB82P": {
       "firstSeen": "2026-12-18",
@@ -1144,7 +1148,7 @@
     },
     "amazon:B0H149LH49": {
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2027-01-02"
     },
     "amazon:B0H1JG7797": {
       "firstSeen": "2026-11-23",
@@ -3986,6 +3990,10 @@
     },
     "ebay:206804686469": {
       "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-02"
+    },
+    "ebay:206805471321": {
+      "firstSeen": "2027-01-02",
       "lastSeen": "2027-01-02"
     },
     "ebay:224885563668": {
@@ -10973,6 +10981,10 @@
     },
     "ebay:960375358564": {
       "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-02"
+    },
+    "ebay:960376900920": {
+      "firstSeen": "2027-01-02",
       "lastSeen": "2027-01-02"
     },
     "overclockers:BG-1BB-EK": {
