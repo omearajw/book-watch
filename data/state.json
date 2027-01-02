@@ -508,7 +508,7 @@
     },
     "amazon:B000X8UMKC": {
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     "amazon:B00197I63Q": {
       "firstSeen": "2026-12-08",
@@ -9982,6 +9982,12 @@
     "ebay:900215213841": {
       "firstSeen": "2027-01-01",
       "lastSeen": "2027-01-02"
+    },
+    "ebay:900215898984": {
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "alertedPrice": 699.99,
+      "alertedAt": "2027-01-02"
     },
     "ebay:920138344646": {
       "firstSeen": "2026-11-28",
