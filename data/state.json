@@ -5939,6 +5939,10 @@
       "firstSeen": "2027-01-02",
       "lastSeen": "2027-01-02"
     },
+    "ebay:307365762295": {
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02"
+    },
     "ebay:317125840494": {
       "firstSeen": "2026-12-26",
       "lastSeen": "2026-12-28",
@@ -15330,6 +15334,77 @@
     "vinted:11398829613": {
       "firstSeen": "2027-01-01",
       "lastSeen": "2027-01-01"
+    },
+    "vinted:11406568896": {
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "details": {
+        "description": "Signed Direbound by Sable Sorensen - hardcover never read signed",
+        "sellerReviews": 67,
+        "sellerStars": 4.9,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/04_01adf_ZaDdxqq4Mp5E6M59UcF222ok/f800/988216f3.webp?s=3bcd492c88d6ac483ff7a703938798befa014793",
+          "https://images1.vinted.net/t/02_01a3c_3A86MPrkw5U31nGCrvFzQM3Q/f800/6f2ac193.webp?s=58d9060383aa23c0acef794a51df88ad3aa648b7",
+          "https://images1.vinted.net/t/06_0109b_YZhYRFxGHb6jeF4DYGRqDhhp/f800/d10efb3f.webp?s=f228be003d34aef40ec4f928d7c11197a7c35f3f"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.12,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 37.45,
+      "alertedAt": "2027-01-02"
+    },
+    "vinted:11406749604": {
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "details": {
+        "description": "INDIE copy Direbound - Sable Sorensen - Sold as seen, has been well read Smoke free home",
+        "sellerReviews": 286,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/01_01d5a_mFTm9muqNdEuB8nEzDyc9Ubk/f800/b9198b2a.webp?s=053fd411573cca98913a1edcb4e54c2d573cf64b",
+          "https://images1.vinted.net/t/04_009ba_ytTnAMxvULU6tQ7aEAgCskXx/f800/77bb5130.webp?s=b3b35b9959bef003b3f621dc1815e91d605d711b",
+          "https://images1.vinted.net/t/03_00639_7e8bN6BCUVABZxw1dPMxmXEi/f800/875754c2.webp?s=e875a7abe101247ca00f6dca2f147a8824953630",
+          "https://images1.vinted.net/t/05_001fc_x1QWRbCYxCKKB4DNvceT4WBw/f800/6edf3c13.webp?s=f3a2bb769fd9404197c7985da7a765e1c3144437",
+          "https://images1.vinted.net/t/06_017bb_6th1bqGcWtkGcv2aCx3ZWXJj/f800/2fc49052.webp?s=dac1c03682defe4367d1804ff17dee03c1770566"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.07,
+          "looksLike": false
+        }
+      }
+    },
+    "vinted:11407085186": {
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "details": {
+        "description": "Fairyloot direbound replica - for display - Fairyloot direbound replica Not a real sword. for display only Inspired by direbound by Sable Sorensen Happy to send more pictures",
+        "sellerReviews": 85,
+        "sellerStars": 5,
+        "reserved": false,
+        "photos": [
+          "https://images1.vinted.net/t/05_0167a_nFPZzSnZvpSRgd5a9GNoTywT/f800/453fb2ba.webp?s=cb49e7ae3311bb488fee630a24ec3a2a52f99cee",
+          "https://images1.vinted.net/t/06_00f9a_GEhF2NWSMiD8ZisTFLe6y3w9/f800/7b828d4d.webp?s=0e7499f7248bf5180e42a08a51ae59e7b53d52e2"
+        ]
+      },
+      "photo": {
+        "direbound-fairyloot": {
+          "refs": "9e4dbe8d02201d65",
+          "score": 0.07,
+          "looksLike": false
+        }
+      },
+      "alertedPrice": 21.7,
+      "alertedAt": "2027-01-02"
     },
     "vinted:5993303450": {
       "firstSeen": "2026-11-28",
